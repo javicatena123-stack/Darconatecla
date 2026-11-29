@@ -1,46 +1,44 @@
-# Radar tecnológico español — 28/11/2026
-Informe parcial. Ventana: 27/11 07:20–28/11 07:20 CET.
+# Radar tecnológico — 29/11/2026
+Ventana: 28/11 07:17–29/11 07:17 CET. Informe parcial.
 
 ## Actualidad
-- WhatsApp y eSIM para viajes: HTCMania, 27/11 14:00, informa de referencias en el código de una beta Android. No es un lanzamiento confirmado ni hay fecha española. https://www.htcmania.com/ — ángulo: cómo funcionan las eSIM de viaje.
-- Black Friday: Xataka, 27/11 18:51 CET, recopilación de AliExpress con tablets, móviles y televisores. https://www.xataka.com/seleccion/mejores-chollos-tecnologia-black-friday-aliexpress-hoy-27-noviembre — comprobar precio final y vendedor.
-- Seguimiento de ofertas de varias tiendas, Xataka, 27/11 09:00–20:28 CET. https://www.xataka.com/event/black-friday-2026-las-mejores-ofertas-y-rebajas-de-mediamarkt-amazon-el-corte-ingles-apple-en-directo/amp — oportunidad: qué promociones siguen vigentes; no se ha comprobado stock.
-- Tecnología retro, Xataka, 27/11 21:46 CET. https://www.xataka.com/seleccion/black-friday-retro-powerplanet-tiene-regalos-tecnologicos-originales-descuentos-71 — selección comercial, no validar descuentos sin historial.
+- SAP: Xataka publicó el 28/11 a las 09:55 un análisis del incidente de seguridad; SAP comunicó actividad sospechosa y no había hallado evidencia de acceso a datos comerciales de clientes. No implica que todos los usuarios estén afectados. https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo/amp
+- Cine e IA: Xataka informó el 28/11, actualizado a las 08:17, de la ausencia de Gods Don't Give Gifts en la lista de aspirantes a animación. La lista es del 23/11; no es un anuncio nuevo de la Academia. https://www.xataka.com/cine-y-tv/primera-pelicula-hecha-ia-no-participara-oscar-hollywood-se-cierra-al-cine-participacion-humana?render=login
+- Consumo: comparativa del 28/11 a las 12:26 reporta Redmi Note 17 a 247 € en Amazon frente a 179 € en AliExpress sin cupón. No verificado en tienda, comprobar variante y vendedor. https://quemovilcompro.es/black-friday-amazon/
+- Contexto comercial: Cyber Monday mañana 30/11; Powerplanet anuncia campaña hasta el 6/12. Página comercial sin hora de publicación. https://www.powerplanetonline.com/es/moviles-ofertas
 
-## Shorts: cinco candidatos de fuente secundaria
-Fuente consultada 28/11: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
-24 vídeos, 2 nuevas entradas, mediana 19 segundos. Las vistas son globales; vistas/día es promedio desde publicación, no incremento de 24 h. No se han verificado métricas nativas.
-| Canal / tema | Vistas | Promedio diario | Likes | Duración | Antigüedad | Enlace | Adaptación |
-|---|---:|---:|---:|---:|---|---|---|
-| Classy Dash / proyector pequeño | 20,8 M | 4,5 M | ocultos | 16 s | 4 días | https://www.youtube.com/shorts/dW9frVFnDfE | prueba de brillo real |
-| MR Latte Green / supuesto Galaxy S27 Ultra | 24,9 M | 4 M | 63.900 | 10 s | 6 días | https://www.youtube.com/shorts/dl5-khzLTzs | distinguir conceptos de anuncios oficiales |
-| CarterPCs / monitor OLED dañado | 16,8 M | 2,5 M | 365.100 | 19 s | 6 días | https://www.youtube.com/shorts/yvhIJI39hZ4 | cuidados de pantalla |
-| Dart Games / historia de modificación de CPU | 17,1 M | 2,4 M | 335.200 | 39 s | 7 días | https://www.youtube.com/shorts/QzKlveG_iZQ | explicar mitos de rendimiento, sin replicar modificaciones |
-| Mrwhosetheboss / peticiones de móviles gratis | 3,9 M | 2,4 M | 184.400 | 60 s | 1 día | https://www.youtube.com/shorts/KfLqv_aqybY | humor sobre expectativas de creadores |
+## Shorts: seguimiento, no novedades verificadas
+Fuente secundaria consultada hoy: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech . La captura coincide con la anterior; no hay evidencia de actualización diaria. Vistas globales y promedio diario, no incremento en 24h. Fechas relativas según agregador; seguidores, comentarios y métricas nativas no verificados.
 
-El supuesto S27 y la afirmación de mejora de CPU no son hechos comprobados. Dos enlaces consultados directamente devolvieron limitación de acceso; los demás se identifican por seguimiento previo. Sin comentarios, seguidores ni fecha exacta verificados. TikTok e Instagram: sin datos contrastados en esta ejecución; no extrapolar Shorts.
+| Tema / canal | Vistas | Promedio/día | Likes | Duración | Antigüedad reportada | Enlace |
+|---|---:|---:|---:|---:|---|---|
+| Miniproyector / Classy Dash | 20,8 M | 4,5 M | ND | 16 s | ND | https://www.youtube.com/shorts/dW9frVFnDfE |
+| Concepto Samsung / MR Latte Green | 24,9 M | 4 M | 63.900 | 10 s | 7 días | https://www.youtube.com/shorts/dl5-khzLTzs |
+| OLED dañado / CarterPCs | 16,8 M | 2,5 M | 365.100 | 19 s | 7 días | https://www.youtube.com/shorts/yvhIJI39hZ4 |
+| Móviles gratis / Mrwhosetheboss | 3,9 M | 2,4 M | 184.400 | 60 s | 2 días | https://www.youtube.com/shorts/KfLqv_aqybY |
+| Face ID / Foeko | 10 M | 1,8 M | 157.300 | 25 s | 6 días | https://www.youtube.com/shorts/PqxgwGCYaD8 |
 
-## Emergentes
-0/5 creadores emergentes verificados. Cinco hipótesis editoriales, no tendencias observadas:
-1. eSIM para viajes: tutorial de compatibilidad.
-2. Ofertas pos-Black Friday: comprobar precio histórico.
-3. Gadgets retro: comparar utilidad y nostalgia.
-4. Conceptos de móviles: detectar renders no oficiales.
-5. OLED: limpieza segura según fabricante.
+Adaptaciones originales: prueba de brillo real, distinguir conceptos de lanzamientos, cuidados OLED, explicar el coste de los móviles, comparar biometría. No reproducir vídeos ajenos.
+
+## TikTok y Reels
+Ignix, semana del 23/11: #gta6 en España 748,6 M de vistas reportadas; Reel de @itsgabycast sobre fotografía con IA 30,2 M de vistas, 18.500 seguidores, 28 s. Datos secundarios semanales, no del día ni verificados nativamente; enlace directo al Reel no confirmado. https://ignix.social/es/trends
+Resumen mensual actualizado el 29/11: https://ignix.social/es/trends/2026-11 ; no equivale a tendencia de 24h.
+
+## Cinco hipótesis emergentes (no creadores verificados)
+1. Comparar precios entre tiendas antes de Cyber Monday.
+2. Diferenciar precio con cupón y sin cupón.
+3. Demostrar brillo de proyectores con luz ambiental.
+4. Explicar cómo detectar móviles conceptuales.
+5. Mostrar diferencias entre reconocimiento facial y huella.
+Sin métricas de crecimiento ni enlaces de vídeos emergentes confirmados.
 
 ## Tres guiones originales
-### 1. ¿WhatsApp venderá internet para viajar? (30 s)
-0–4: “¿Y si pudieras contratar datos para viajar desde WhatsApp?”
-4–20: “Se han encontrado referencias a eSIM de viaje en una beta. Una eSIM permite activar un plan compatible sin cambiar la tarjeta física. Pero esto todavía no significa que la función esté disponible.”
-20–30: “Comprueba si tu móvil admite eSIM y si el plan cubre tu destino. ¿La usarías?” Visual: mapa, ajustes eSIM, rótulo BETA; no simular interfaz oficial.
-### 2. ¿Te perdiste Black Friday? (30 s)
-0–4: “No compres por miedo a perder el descuento.”
-4–22: “Compara el precio de la misma versión, mira el historial, suma el envío y revisa quién vende el producto. El Cyber Monday es el 30 de noviembre, pero no garantiza mejores precios.”
-22–30: “Guarda el precio de hoy y decide con datos.” Visual: comparador y carrito, sin cifras inventadas.
-### 3. ¿Ese móvil viral existe? (25 s)
-0–4: “Millones de vistas no convierten un render en un móvil real.”
-4–18: “Busca el modelo en la web oficial, comprueba la fecha del anuncio y distingue filtraciones, conceptos y productos disponibles.”
-18–25: “Antes de compartirlo, verifica la fuente.” Visual: búsqueda oficial y rótulos concepto/confirmado.
+### 1. Cyber Monday (30 s)
+0–5: «¿El mismo móvil por 68 euros menos?». 5–20: «Una comparativa de ayer mostraba el Redmi Note 17 a 247 euros en una tienda y 179 en otra. Pero revisa memoria, vendedor, garantía y envío». 20–30: «Mañana compara el precio final, no el cartel de descuento. Guarda este vídeo». Visual: captura fechada del comparador, ocultar datos personales; verificar precios antes de grabar.
+### 2. Cine con IA (30 s)
+0–5: «¿Puede una película hecha con IA competir por un Oscar?». 5–20: «Una película generada con IA no aparece en la lista de aspirantes a animación publicada el 23 de noviembre. Eso no significa que toda película que use IA esté excluida». 20–30: «¿Dónde pondrías el límite entre herramienta y autor?». Visual: texto y gráficos propios.
+### 3. Proyectores (30 s)
+0–5: «¿Un proyector de bolsillo sustituye a tu tele?». 5–20: «Mira la resolución nativa, los lúmenes ANSI y cómo se ve con luz ambiente. Que acepte una señal 4K no significa que proyecte en 4K». 20–30: «Antes de comprar, busca una prueba real». Visual: demostración propia en habitación clara y oscura.
 
-## Balance
-4 publicaciones recientes con fecha y hora; 5 candidatos secundarios; 0/5 métricas nativas; 0/5 emergentes verificados; 3/3 guiones. Precios y disponibilidad no comprobados. Prioridad editorial: eSIM y compras pos-Black Friday.
+## Carencias
+Dos publicaciones periodísticas recientes (una con hora de actualización), una comparativa comercial fechada. Cinco candidatos de seguimiento secundarios; cero vídeos con métricas nativas verificadas y cero creadores emergentes verificados. No se confirma crecimiento diario, fecha exacta de todos los vídeos, comentarios ni audiencia española de cada vídeo. Prioridad: comparativa de precios antes de Cyber Monday.
