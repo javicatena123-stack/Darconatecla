@@ -1,50 +1,48 @@
-# Radar tecnológico — 30/11/2026
-Ventana: 29/11 07:53–30/11 07:53 CET. Informe parcial. Especial Cyber Monday.
+# Radar tecnológico — 01/12/2026
+Ventana: 30/11 07:53–01/12 07:53 CET. Informe parcial.
 
 ## Actualidad
-- 29/11 09:30, Xataka: entrevista a Samsung sobre Micro RGB como alternativa en televisores grandes. Las cuotas citadas son declaraciones de la empresa, no auditoría independiente. https://www.xataka.com/televisores/micro-rgb-va-a-venir-futuro-a-pasos-agigantados-pablo-requejo-director-marketing-ventas-samsung/amp
-- 29/11 10:16, Xataka Selección: outlet MediaMarkt en eBay, iPhone 17 a 899,10 €, MacBook Neo a 636,65 € y Galaxy Watch7 LTE a 145 €. Precios publicados, no verificados en carrito; revisar estado y garantía. https://www.xataka.com/seleccion/liquidacion-outlet-online-mediamarkt-black-friday-iphone-macbook-oferta/amp
-- 29/11 12:30, Xataka: Movistar Plus anuncia estrenos de diciembre para usuarios de la plataforma, sean o no clientes de telefonía Movistar. https://www.xataka.com/internet-y-television/movistar-plus-ha-preparado-aluvion-estrenos-para-diciembre-preparate-para-maraton-cine-series/amp
-- 29/11 15:16, Xataka Selección: CMF Watch Pro 2 anunciado a 34 €, Xiaomi G27i a 103 €, iPad a 433,99 €. Comprobar cupones y vendedor. https://www.xataka.com/seleccion/black-friday-ha-terminado-ofertas-no-aliexpress-tiene-todos-estos-descuentos-smartwatches-tablets/amp
-- Alerta de seguridad: Xataka actualizado 29/11 12:13 informa de acceso no autorizado a datos personales y médicos de clientes de Sanitas, según comunicación a afectados. Hora original no confirmada; no contabilizar como publicación nueva estricta. Evitar enlaces de mensajes inesperados y contactar por canales oficiales. https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas
+- 30/11 17:16 CET, Xataka: DAZN anuncia plan anual Fútbol por 109,99 € frente a 219,99 €, promoción publicada hasta el 6/12. Revisar permanencia, renovación y partidos incluidos; precio no verificado en comercio. https://www.xataka.com/seleccion/dazn-deja-a-mitad-precio-primera-vez-historia-su-plan-futbol-podras-ver-barcelona-atletico-madrid-partidos
+- 30/11 11:00 CET, Xataka: sorteo de Roomba Max 705 Combo valorado en 1.099 €, reservado a suscriptores Xtra. Es promoción, no lanzamiento ni descuento. https://www.xataka.com/xataka-xtra/nuevo-sorteo-exclusivo-para-suscriptores-xataka-xtra-asi-puedes-conseguir-irobot-roomba-max-705-combo
+- 30/11 08:50 CET, Xataka: artículo de seguimiento sobre dificultades comerciales y de elegibilidad del cine generado con IA. Los acontecimientos originales son anteriores; no implica prohibición general de IA en los Oscar. https://www.xataka.com/cine-y-tv/primera-pelicula-hecha-ia-no-participara-oscar-hollywood-se-cierra-al-cine-participacion-humana
 
 ## Cinco candidatos virales
-Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech — corte 29/11, 24 vídeos, tres nuevas entradas, mediana 1,2 M vistas/día. Vistas globales; promedio desde publicación, no incremento de 24 h. Selección editorial, no ranking exhaustivo.
-| Creador y tema | Vistas | Promedio/día | Likes | Duración | Antigüedad aproximada | Enlace |
-|---|---:|---:|---:|---:|---|---|
-| SCUF PE, mantenimiento PS5 | 3,3 M | 2,3 M | 161.900 | 158 s | 1 día | https://www.youtube.com/shorts/NJfhlBkccjY |
-| garczin, protector de pantalla | 2 M | 2 M | 11.900 | 15 s | mismo día | https://www.youtube.com/shorts/-OLyEeb4SBI |
-| Classy Dash, proyector pequeño | 20,8 M | 3,6 M | ocultos | 16 s | 6 días | https://www.youtube.com/shorts/dW9frVFnDfE |
-| CarterPCs, monitor OLED dañado | 17,7 M | 2,2 M | 377.500 | 19 s | 8 días | https://www.youtube.com/shorts/yvhIJI39hZ4 |
-| MR Latte Green, supuesto Galaxy S27 Ultra | 24,9 M | 3,3 M | 63.900 | 10 s | 7 días | https://www.youtube.com/shorts/dl5-khzLTzs |
+Fuente: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech . Índice del 30/11: 24 vídeos, seis nuevas entradas, mediana 1,3 M vistas/día. La apertura devolvió corte del 29/11; distinguir fechas. Vistas globales, promedio desde publicación, no incremento diario.
+| Creador y tema | Corte | Vistas | Promedio/día | Likes | Duración | Enlace |
+|---|---|---:|---:|---:|---|---|
+| CarterPCs, PC gaming para Navidad | 30/11 índice | 3,1 M | 3 M | 206.200 | 70 s | enlace individual no recuperado; fuente arriba |
+| Classy Dash, miniproyector | 30/11 índice | 20,9 M | 3,1 M | ocultos | 16 s | https://www.youtube.com/shorts/dW9frVFnDfE |
+| MR Latte Green, supuesto Galaxy S27 Ultra | 30/11 índice | 24,9 M | 2,9 M | 63.900 | 10 s | https://www.youtube.com/shorts/dl5-khzLTzs |
+| SCUF PE, mantenimiento PS5 | 29/11 seguimiento | 3,3 M | 2,3 M | 161.900 | 158 s | https://www.youtube.com/shorts/NJfhlBkccjY |
+| garczin, protector de pantalla | 29/11 seguimiento | 2 M | 2 M | 11.900 | 15 s | https://www.youtube.com/shorts/-OLyEeb4SBI |
 
-Los dos primeros son nuevas entradas del corte. Adaptaciones: limpieza segura de consola sin desmontaje; prueba de protector con luz lateral; comparar brillo de proyectores; cuidados OLED según fabricante; distinguir conceptos de móviles de anuncios oficiales. No dar por real el S27 del vídeo. Acceso nativo no verificado; YouTube limitó las consultas de los dos nuevos enlaces. Comentarios, seguidores y fecha exacta no disponibles.
+Adaptaciones originales: presupuesto PC por resolución y juegos; prueba de proyector con luz; distinguir conceptos de anuncios oficiales; ventilación de consola; comparación de reflejos. No se verificaron métricas nativas, comentarios, seguidores ni fechas exactas.
 
-## Reels y TikTok
-Ignix muestra en su resultado indexado de la semana del 30/11 dos señales de IA: @aiagentgeorg (16,3 M vistas, 84.900 seguidores, 20 s, comparación de prompts de vídeo) y @youhadmeatllm (2,1 M vistas, 11.500 seguidores, 60 s, diagnóstico Wi-Fi). https://ignix.social/es/trends/instagram/ai — la apertura devolvió una versión anterior del 23/11, por lo que son candidatos provisionales, sin enlace directo al reel ni validación nativa. No se conoce el país de audiencia ni crecimiento diario.
-TikTok: https://ignix.social/es/trends/tiktok — edición indexada 30/11, el proveedor indica que los vídeos mostrados para España son de EE. UU.; no se identificó una muestra tecnológica española válida. No se atribuyen métricas a España.
+## Cinco candidatos emergentes
+Fuente secundaria semanal del 30/11, consultada y abierta: https://ignix.social/es/trends/instagram/ai . No hay enlaces individuales recuperados ni país de audiencia, fecha exacta o crecimiento diario. No se clasifican como emergentes plenamente verificados. Enlaces de perfil por identificador, no del reel.
+| Creador | Tema | Vistas | Seguidores | Ratio reportado | Duración |
+|---|---|---:|---:|---:|---:|
+| [youhadmeatllm](https://www.instagram.com/youhadmeatllm/) | Diagnóstico Wi-Fi | 2,1 M | 11.500 | 186,5× | 60 s |
+| [aiwithterri](https://www.instagram.com/aiwithterri/) | Memoria de ChatGPT | 1,2 M | 11.800 | 103,2× | 121 s |
+| [tonistelk](https://www.instagram.com/tonistelk/) | Estilos de animación IA | 1,6 M | 19.000 | 84× | 16 s |
+| [mrcreates.ai](https://www.instagram.com/mrcreates.ai/) | Edición de vídeo con IA | 1,5 M | 28.700 | 51,2× | 84 s |
+| [thehatgpt](https://www.instagram.com/thehatgpt/) | Privacidad de asistentes IA | 1,1 M | 25.500 | 43,9× | 170 s |
 
-## Cinco oportunidades emergentes (hipótesis, no creadores confirmados)
-1. Diagnóstico Wi-Fi doméstico: medir antes y después de cambiar ubicación del router; señal provisional de Reels anterior.
-2. Protector de pantalla: comparar reflejos, tacto y huellas; nueva entrada de Shorts.
-3. Mantenimiento de consola: limpieza exterior y ventilación; nueva entrada de Shorts.
-4. Micro RGB frente a OLED y Mini LED: explicar diferencias sin prometer superioridad universal; entrevista Samsung.
-5. Fraudes tras filtraciones: enseñar a reconocer mensajes personalizados; alerta Sanitas.
-Prioridad editorial: seguridad y protector de pantalla, seguidos de ofertas de Cyber Monday.
+Ratios del proveedor calculados con cifras no redondeadas. Adaptar al español: prueba de velocidad Wi-Fi, revisar memoria y corregir inferencias, comparar animaciones con el mismo prompt, editar un clip real, revisar controles de datos. TikTok: https://ignix.social/es/trends — clasificación semanal con #motogp España 142,6 M vistas reportadas, no señal tecnológica específica ni crecimiento diario; no se identificaron vídeos tecnológicos españoles verificables.
 
 ## Tres guiones originales
-### 1. Cyber Monday: ¿un reloj por 34 €? (30 s)
-0–4: «¿Un smartwatch por 34 euros? Antes de comprarlo, mira esto». Mostrar precio publicado del CMF Watch Pro 2.
-4–23: «Ayer se anunció ese precio, pero comprueba el cupón, el vendedor y la garantía. Y si necesitas GPS, pagos o responder mensajes, revisa las funciones exactas antes de pagar».
-23–30: «El mejor descuento es el de algo que realmente necesitas. Guarda este vídeo». Visual: carrito y ficha, ocultando datos personales. No afirmar vigencia sin verificar.
-### 2. Si conocen tu DNI, no significa que sean tu empresa (30 s)
-0–5: «Que un mensaje conozca tus datos no demuestra que sea legítimo».
-5–24: «Tras el incidente de Sanitas del que informa Xataka, conviene desconfiar de mensajes inesperados que pidan códigos o pagos. Entra tú mismo en la aplicación oficial y consulta cualquier aviso por un canal conocido».
-24–30: «No compartas códigos de verificación. Envíaselo a quien pueda necesitarlo». Visual: mensaje ficticio sin datos reales.
-### 3. ¿Tu protector de pantalla empeora la imagen? (30 s)
-0–4: «Antes de comprar un protector, prueba estas tres cosas».
-4–24: «Mira los reflejos bajo una lámpara, comprueba si el tacto responde bien y prueba el lector de huellas si tu móvil lo tiene. No todos los protectores se comportan igual».
-24–30: «¿Prefieres mate o transparente?». Visual: comparación real, misma luz y brillo, sin simular resultados.
+### 1. ¿Qué sabe ChatGPT de ti? (30 s)
+0–4: «¿Sabes qué recuerda realmente ChatGPT de ti?».
+4–24: «Abre Configuración, Personalización y revisa el resumen de memoria. Comprueba qué información es correcta y qué quieres cambiar. No confundas una inferencia de la IA con un dato que tú le hayas contado».
+24–30: «Revisa también los controles de datos. Guarda este vídeo». Visual: grabación de ajustes con datos personales ocultos.
+### 2. ¿Qué PC gaming regalar en Navidad? (35 s)
+0–5: «Antes de gastar mil euros en un PC gaming, responde estas tres preguntas».
+5–27: «¿A qué juegos vas a jugar? ¿A qué resolución? ¿Qué monitor tienes? Elige los componentes para ese objetivo, no solo por las luces RGB. Incluye monitor y periféricos en el presupuesto».
+27–35: «Dime tu presupuesto y resolución». Visual: tres fichas sin precios inventados.
+### 3. ¿DAZN por nueve euros al mes? (30 s)
+0–5: «Una oferta anual no es lo mismo que una mensual».
+5–24: «Xataka publicó ayer un precio de 109,99 euros por doce meses del plan Fútbol. Equivale a unos 9,17 euros al mes, pero comprueba el compromiso, el importe de renovación y los partidos incluidos».
+24–30: «Comprueba el precio final antes de contratar». Visual: calculadora y condiciones oficiales, sin afirmar vigencia no comprobada.
 
 ## Carencias
-Cuatro publicaciones con hora dentro de ventana, una alerta con hora de actualización. Cinco candidatos virales secundarios, cero métricas nativas confirmadas, cero creadores emergentes plenamente verificados, cinco hipótesis editoriales, tres guiones. No se han confirmado precios en tienda ni comunicado primario de Sanitas. No inventar datos ni reutilizar métricas antiguas como actuales.
+Tres publicaciones fechadas, una promocional y otra de seguimiento. Cinco candidatos virales secundarios (dos con corte anterior y uno sin enlace individual), cinco candidatos de nicho secundarios sin enlaces directos a reels, cero verificados nativamente. No se ha confirmado crecimiento en 24 horas, audiencia española individual, precios en comercio ni métricas TikTok tecnológicas. Tres guiones. Prioridad: memoria y privacidad de IA, seguida de PC gaming navideño.
