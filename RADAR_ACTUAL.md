@@ -1,48 +1,40 @@
-# Radar tecnológico — 01/12/2026
-Ventana: 30/11 07:53–01/12 07:53 CET. Informe parcial.
+# Radar tecnológico — 02/12/2026
+Informe parcial. Ventana de noticias: 01/12 07:58–02/12 07:58 CET. Consulta: 02/12.
 
 ## Actualidad
-- 30/11 17:16 CET, Xataka: DAZN anuncia plan anual Fútbol por 109,99 € frente a 219,99 €, promoción publicada hasta el 6/12. Revisar permanencia, renovación y partidos incluidos; precio no verificado en comercio. https://www.xataka.com/seleccion/dazn-deja-a-mitad-precio-primera-vez-historia-su-plan-futbol-podras-ver-barcelona-atletico-madrid-partidos
-- 30/11 11:00 CET, Xataka: sorteo de Roomba Max 705 Combo valorado en 1.099 €, reservado a suscriptores Xtra. Es promoción, no lanzamiento ni descuento. https://www.xataka.com/xataka-xtra/nuevo-sorteo-exclusivo-para-suscriptores-xataka-xtra-asi-puedes-conseguir-irobot-roomba-max-705-combo
-- 30/11 08:50 CET, Xataka: artículo de seguimiento sobre dificultades comerciales y de elegibilidad del cine generado con IA. Los acontecimientos originales son anteriores; no implica prohibición general de IA en los Oscar. https://www.xataka.com/cine-y-tv/primera-pelicula-hecha-ia-no-participara-oscar-hollywood-se-cierra-al-cine-participacion-humana
+- 01/12 15:46 CET, Xataka: ofertas posteriores al Cyber Monday. Pixel 11 256 GB anunciado a 592 € con cupón frente a 799 €; Sony WH-1000XM6 a 298 €; Kioxia Exceria G3 1 TB a 159,95 €. Precios de prensa afiliada, no confirmados en tiendas. https://www.xataka.com/seleccion/acabaron-black-friday-cyber-monday-no-ofertas-puedes-aprovechar-todos-estos-chollos-consolas-moviles
+- 01/12 10:16 CET, Xataka: liquidación de iPhone 17 en outlet MediaMarkt; comprobar estado, batería, garantía y disponibilidad. https://www.xataka.com/seleccion/mediamarkt-esta-liquidando-su-outlet-este-iphone-17-cuesta-casi-como-iphone-17e
+- 01/12 17:46 CET, Xataka: seguimiento de la promoción de DAZN y opciones de streaming deportivo. No es una nueva promoción; revisar compromiso y renovación. https://www.xataka.com/seleccion/real-madrid-atleti-barcelona-juegan-jornada-clave-laliga-este-miercoles-asi-puedes-ver-dos-partidazos-movistar-plus-dazn
+- Señal adicional: portada de Xataka del 01/12 15:42 informa de mayor uso de Gemini frente a Claude en OpenRouter; no extrapolar a todos los usuarios de IA. Enlace individual no recuperado: https://www.xataka.com/
 
-## Cinco candidatos virales
-Fuente: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech . Índice del 30/11: 24 vídeos, seis nuevas entradas, mediana 1,3 M vistas/día. La apertura devolvió corte del 29/11; distinguir fechas. Vistas globales, promedio desde publicación, no incremento diario.
-| Creador y tema | Corte | Vistas | Promedio/día | Likes | Duración | Enlace |
-|---|---|---:|---:|---:|---|---|
-| CarterPCs, PC gaming para Navidad | 30/11 índice | 3,1 M | 3 M | 206.200 | 70 s | enlace individual no recuperado; fuente arriba |
-| Classy Dash, miniproyector | 30/11 índice | 20,9 M | 3,1 M | ocultos | 16 s | https://www.youtube.com/shorts/dW9frVFnDfE |
-| MR Latte Green, supuesto Galaxy S27 Ultra | 30/11 índice | 24,9 M | 2,9 M | 63.900 | 10 s | https://www.youtube.com/shorts/dl5-khzLTzs |
-| SCUF PE, mantenimiento PS5 | 29/11 seguimiento | 3,3 M | 2,3 M | 161.900 | 158 s | https://www.youtube.com/shorts/NJfhlBkccjY |
-| garczin, protector de pantalla | 29/11 seguimiento | 2 M | 2 M | 11.900 | 15 s | https://www.youtube.com/shorts/-OLyEeb4SBI |
+## Cinco candidatos virales (Shorts)
+Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech — actualización 01/12, 24 vídeos, 8 entradas nuevas, mediana 1,3 M vistas/día. Vistas globales; vistas/día es promedio desde publicación, no incremento de 24 h. Edad relativa según ficha, no fecha exacta.
+| Canal y tema | Vistas | Promedio/día | Likes | Duración | Edad aproximada | Enlace |
+|---|---:|---:|---:|---:|---|---|
+| CarterPCs, película nanotexturizada de supuesto iPhone Duo | 8,6 M | 7,4 M | 214.100 | 43 s | 1 día | https://www.youtube.com/shorts/12LCG1RtLwI |
+| Classy Dash, miniproyector | 20,9 M | 2,7 M | Ocultos | 16 s | 8 días | https://www.youtube.com/shorts/dW9frVFnDfE |
+| MrLimboGreen, supuesto Galaxy S27 Ultra | 3,4 M | 2,2 M | 8.200 | 12 s | 2 días | https://www.youtube.com/shorts/6KUa_vYfoEA |
+| garczin, protector de pantalla | 4,8 M | 1,8 M | 45.500 | 15 s | 3 días | https://www.youtube.com/shorts/-OLyEeb4SBI |
+| BeluHistorias, renovación familiar de móviles | 1,8 M | 1,8 M | 22.100 | 32 s | 1 día | https://www.youtube.com/shorts/x6q7gCMBibE |
 
-Adaptaciones originales: presupuesto PC por resolución y juegos; prueba de proyector con luz; distinguir conceptos de anuncios oficiales; ventilación de consola; comparación de reflejos. No se verificaron métricas nativas, comentarios, seguidores ni fechas exactas.
+Ideas de adaptación: prueba de reflejos sin retirar capas de fábrica; comparación de proyectores; distinguir conceptos de productos oficiales; prueba de tacto y huellas; elegir móviles según necesidades familiares. No se ha visto el contenido nativo: ganchos propuestos, no transcripciones. No confirmar la existencia de los modelos supuestos. Tres entradas nuevas en la selección. YouTube limitó el acceso directo; seguidores, comentarios, compartidos y audiencia española exacta no disponibles.
 
-## Cinco candidatos emergentes
-Fuente secundaria semanal del 30/11, consultada y abierta: https://ignix.social/es/trends/instagram/ai . No hay enlaces individuales recuperados ni país de audiencia, fecha exacta o crecimiento diario. No se clasifican como emergentes plenamente verificados. Enlaces de perfil por identificador, no del reel.
-| Creador | Tema | Vistas | Seguidores | Ratio reportado | Duración |
+## Cinco candidatos emergentes (Instagram)
+Fuente semanal secundaria, 30/11, seguimiento sin actualización diaria: https://ignix.social/trends/instagram/ai
+| Perfil | Tema | Vistas | Seguidores | Ratio reportado | Duración |
 |---|---|---:|---:|---:|---:|
-| [youhadmeatllm](https://www.instagram.com/youhadmeatllm/) | Diagnóstico Wi-Fi | 2,1 M | 11.500 | 186,5× | 60 s |
-| [aiwithterri](https://www.instagram.com/aiwithterri/) | Memoria de ChatGPT | 1,2 M | 11.800 | 103,2× | 121 s |
-| [tonistelk](https://www.instagram.com/tonistelk/) | Estilos de animación IA | 1,6 M | 19.000 | 84× | 16 s |
-| [mrcreates.ai](https://www.instagram.com/mrcreates.ai/) | Edición de vídeo con IA | 1,5 M | 28.700 | 51,2× | 84 s |
-| [thehatgpt](https://www.instagram.com/thehatgpt/) | Privacidad de asistentes IA | 1,1 M | 25.500 | 43,9× | 170 s |
+| https://www.instagram.com/youhadmeatllm/ | Diagnóstico Wi-Fi | 2,1 M | 11.500 | 186,5x | 60 s |
+| https://www.instagram.com/aiwithterri/ | Memoria de ChatGPT | 1,2 M | 11.800 | 103,2x | 121 s |
+| https://www.instagram.com/tonistelk/ | Animación IA | 1,6 M | 19.000 | 84x | 16 s |
+| https://www.instagram.com/mrcreates.ai/ | Edición de vídeo IA | 1,5 M | 28.700 | 51,2x | 84 s |
+| https://www.instagram.com/thehatgpt/ | Privacidad IA | 1,1 M | 25.500 | 43,9x | 170 s |
 
-Ratios del proveedor calculados con cifras no redondeadas. Adaptar al español: prueba de velocidad Wi-Fi, revisar memoria y corregir inferencias, comparar animaciones con el mismo prompt, editar un clip real, revisar controles de datos. TikTok: https://ignix.social/es/trends — clasificación semanal con #motogp España 142,6 M vistas reportadas, no señal tecnológica específica ni crecimiento diario; no se identificaron vídeos tecnológicos españoles verificables.
+Ratios del proveedor, cifras redondeadas. Enlaces a perfiles, no a Reels individuales; fechas exactas, likes, comentarios, compartidos y métricas nativas no recuperados. No afirmar crecimiento diario ni origen español. TikTok: https://ignix.social/es/trends consultado; no se obtuvieron candidatos tecnológicos españoles con métricas suficientes.
 
 ## Tres guiones originales
-### 1. ¿Qué sabe ChatGPT de ti? (30 s)
-0–4: «¿Sabes qué recuerda realmente ChatGPT de ti?».
-4–24: «Abre Configuración, Personalización y revisa el resumen de memoria. Comprueba qué información es correcta y qué quieres cambiar. No confundas una inferencia de la IA con un dato que tú le hayas contado».
-24–30: «Revisa también los controles de datos. Guarda este vídeo». Visual: grabación de ajustes con datos personales ocultos.
-### 2. ¿Qué PC gaming regalar en Navidad? (35 s)
-0–5: «Antes de gastar mil euros en un PC gaming, responde estas tres preguntas».
-5–27: «¿A qué juegos vas a jugar? ¿A qué resolución? ¿Qué monitor tienes? Elige los componentes para ese objetivo, no solo por las luces RGB. Incluye monitor y periféricos en el presupuesto».
-27–35: «Dime tu presupuesto y resolución». Visual: tres fichas sin precios inventados.
-### 3. ¿DAZN por nueve euros al mes? (30 s)
-0–5: «Una oferta anual no es lo mismo que una mensual».
-5–24: «Xataka publicó ayer un precio de 109,99 euros por doce meses del plan Fútbol. Equivale a unos 9,17 euros al mes, pero comprueba el compromiso, el importe de renovación y los partidos incluidos».
-24–30: «Comprueba el precio final antes de contratar». Visual: calculadora y condiciones oficiales, sin afirmar vigencia no comprobada.
+1. Pantalla mate o brillante (30 s). 0–4: «¿Tu protector de pantalla te está robando calidad de imagen?» 4–22: «Pon dos móviles bajo la misma lámpara. Compara reflejos, nitidez y tacto. Un acabado mate puede reducir reflejos, pero también cambiar la percepción de la imagen. No retires capas instaladas de fábrica sin consultar al fabricante». 22–30: «¿Qué prefieres: menos reflejos o máxima nitidez?» Visual: lámpara, texto pequeño, huella.
+2. Ofertas después del Black Friday (30 s). 0–4: «¿Te perdiste el Black Friday? No compres todavía sin comparar». 4–23: «Ayer se publicó un Pixel 11 de 256 GB por 592 euros con cupón, frente a 799 en otra tienda. Son 207 euros de diferencia anunciada. Comprueba vendedor, garantía, envío y que el cupón siga funcionando». 23–30: «Guarda este vídeo antes de comprar regalos». Visual: capturas de precios fechadas; verificar antes de grabar.
+3. Wi-Fi lento (35 s). 0–4: «¿Tu internet va lento aunque pagues fibra rápida?» 4–27: «Haz una prueba cerca del router y otra en tu habitación. Si cambia mucho, puede ser cobertura o interferencias. Prueba las bandas de 2,4 y 5 GHz y compara. No necesitas contratar más velocidad sin saber dónde está el problema». 27–35: «¿En qué habitación te falla más?» Visual: dos pruebas reales, sin inventar resultados.
 
-## Carencias
-Tres publicaciones fechadas, una promocional y otra de seguimiento. Cinco candidatos virales secundarios (dos con corte anterior y uno sin enlace individual), cinco candidatos de nicho secundarios sin enlaces directos a reels, cero verificados nativamente. No se ha confirmado crecimiento en 24 horas, audiencia española individual, precios en comercio ni métricas TikTok tecnológicas. Tres guiones. Prioridad: memoria y privacidad de IA, seguida de PC gaming navideño.
+## Balance
+3 publicaciones fechadas con enlace individual y una señal adicional de portada. 5 candidatos virales secundarios, 5 emergentes secundarios de seguimiento, 0/10 métricas nativas verificadas, 3 guiones. Prioridad editorial: pantalla mate frente a brillante, por la nueva señal de Shorts y la facilidad de demostrarla. Informe parcial; no se rellenan datos ausentes.
