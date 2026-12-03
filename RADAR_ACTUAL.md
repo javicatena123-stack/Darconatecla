@@ -1,40 +1,39 @@
-# Radar tecnológico — 02/12/2026
-Informe parcial. Ventana de noticias: 01/12 07:58–02/12 07:58 CET. Consulta: 02/12.
+# Radar tecnológico — 03/12/2026
+Informe parcial. Ventana: 02/12 07:26–03/12 07:26 CET.
 
 ## Actualidad
-- 01/12 15:46 CET, Xataka: ofertas posteriores al Cyber Monday. Pixel 11 256 GB anunciado a 592 € con cupón frente a 799 €; Sony WH-1000XM6 a 298 €; Kioxia Exceria G3 1 TB a 159,95 €. Precios de prensa afiliada, no confirmados en tiendas. https://www.xataka.com/seleccion/acabaron-black-friday-cyber-monday-no-ofertas-puedes-aprovechar-todos-estos-chollos-consolas-moviles
-- 01/12 10:16 CET, Xataka: liquidación de iPhone 17 en outlet MediaMarkt; comprobar estado, batería, garantía y disponibilidad. https://www.xataka.com/seleccion/mediamarkt-esta-liquidando-su-outlet-este-iphone-17-cuesta-casi-como-iphone-17e
-- 01/12 17:46 CET, Xataka: seguimiento de la promoción de DAZN y opciones de streaming deportivo. No es una nueva promoción; revisar compromiso y renovación. https://www.xataka.com/seleccion/real-madrid-atleti-barcelona-juegan-jornada-clave-laliga-este-miercoles-asi-puedes-ver-dos-partidazos-movistar-plus-dazn
-- Señal adicional: portada de Xataka del 01/12 15:42 informa de mayor uso de Gemini frente a Claude en OpenRouter; no extrapolar a todos los usuarios de IA. Enlace individual no recuperado: https://www.xataka.com/
+- 02/12 16:00 CET, Xataka: Dots de ChatGPT llegan a España. OpenAI confirma despliegue gradual en Plus y ampliación regional de Pro; mayores de 18 años. No garantizar acceso inmediato. https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente
+  Fuente primaria: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ y https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- 02/12 11:05 CET, Xataka: malware que utiliza IA para personalizar ataques a partir de información robada. Ángulo: prevención de phishing; sin reproducir procedimientos del atacante. https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor
+- 02/12 11:06 CET, Xataka: Cursor pasa a integrarse bajo Grok Build, según el medio; conserva editor y modelos externos. Confirmación primaria pendiente. https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build
 
-## Cinco candidatos virales (Shorts)
-Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech — actualización 01/12, 24 vídeos, 8 entradas nuevas, mediana 1,3 M vistas/día. Vistas globales; vistas/día es promedio desde publicación, no incremento de 24 h. Edad relativa según ficha, no fecha exacta.
-| Canal y tema | Vistas | Promedio/día | Likes | Duración | Edad aproximada | Enlace |
-|---|---:|---:|---:|---:|---|---|
-| CarterPCs, película nanotexturizada de supuesto iPhone Duo | 8,6 M | 7,4 M | 214.100 | 43 s | 1 día | https://www.youtube.com/shorts/12LCG1RtLwI |
-| Classy Dash, miniproyector | 20,9 M | 2,7 M | Ocultos | 16 s | 8 días | https://www.youtube.com/shorts/dW9frVFnDfE |
-| MrLimboGreen, supuesto Galaxy S27 Ultra | 3,4 M | 2,2 M | 8.200 | 12 s | 2 días | https://www.youtube.com/shorts/6KUa_vYfoEA |
-| garczin, protector de pantalla | 4,8 M | 1,8 M | 45.500 | 15 s | 3 días | https://www.youtube.com/shorts/-OLyEeb4SBI |
-| BeluHistorias, renovación familiar de móviles | 1,8 M | 1,8 M | 22.100 | 32 s | 1 día | https://www.youtube.com/shorts/x6q7gCMBibE |
+## Cinco candidatos virales
+Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech . Índice del 02/12: 24 vídeos, 22 canales, 2 nuevas entradas, mediana 1,3 M vistas/día. La página abierta devuelve el 01/12. Se separan las fechas; no mezclar capturas como crecimiento. Vistas globales, promedio desde publicación.
+| Canal / tema | Vistas | Promedio/día | Likes | Duración | Captura | Enlace |
+|---|---:|---:|---:|---|---|---|
+| CarterPCs / película nanotexturizada de supuesto iPhone | 5,3 M | 5,2 M | 243.500 | 43 s | 02/12 índice | https://www.youtube.com/shorts/12LCG1RtLwI |
+| Crazy zone / resistencia JBL GO4 | 9,8 M | 877.100 | 33.700 | 25 s | 02/12 índice | https://www.youtube.com/shorts/nZRhGF9ybs0 |
+| Tonii frati / renovación de iPhone | 5,8 M | 867.900 | 188.500 | 74 s | 02/12 índice | Enlace individual no recuperado |
+| DBsono / audio y graves | 14 M | 867.600 | 140.700 | 13 s | 02/12 índice | Enlace individual no recuperado |
+| garczin / protector de pantalla | 4,8 M | 1,8 M | 45.500 | 15 s | 01/12 seguimiento | https://www.youtube.com/shorts/-OLyEeb4SBI |
 
-Ideas de adaptación: prueba de reflejos sin retirar capas de fábrica; comparación de proyectores; distinguir conceptos de productos oficiales; prueba de tacto y huellas; elegir móviles según necesidades familiares. No se ha visto el contenido nativo: ganchos propuestos, no transcripciones. No confirmar la existencia de los modelos supuestos. Tres entradas nuevas en la selección. YouTube limitó el acceso directo; seguidores, comentarios, compartidos y audiencia española exacta no disponibles.
+La cifra de CarterPCs es inferior a la de ayer (8,6 M); inconsistencia del proveedor, no interpretar como caída real. Enlaces de CarterPCs y Crazy zone recuperados de informes anteriores; no revalidados nativamente. Ideas: reflejos sin retirar capas de fábrica; explicar IP67 sin pruebas destructivas; comparar coste total de renovación; comparar altavoces a volumen igual; comprobar tacto y huella. No se ha inspeccionado el vídeo nativo. Seguidores, comentarios, compartidos y audiencia exacta no disponibles.
 
-## Cinco candidatos emergentes (Instagram)
-Fuente semanal secundaria, 30/11, seguimiento sin actualización diaria: https://ignix.social/trends/instagram/ai
-| Perfil | Tema | Vistas | Seguidores | Ratio reportado | Duración |
-|---|---|---:|---:|---:|---:|
-| https://www.instagram.com/youhadmeatllm/ | Diagnóstico Wi-Fi | 2,1 M | 11.500 | 186,5x | 60 s |
-| https://www.instagram.com/aiwithterri/ | Memoria de ChatGPT | 1,2 M | 11.800 | 103,2x | 121 s |
-| https://www.instagram.com/tonistelk/ | Animación IA | 1,6 M | 19.000 | 84x | 16 s |
-| https://www.instagram.com/mrcreates.ai/ | Edición de vídeo IA | 1,5 M | 28.700 | 51,2x | 84 s |
-| https://www.instagram.com/thehatgpt/ | Privacidad IA | 1,1 M | 25.500 | 43,9x | 170 s |
-
-Ratios del proveedor, cifras redondeadas. Enlaces a perfiles, no a Reels individuales; fechas exactas, likes, comentarios, compartidos y métricas nativas no recuperados. No afirmar crecimiento diario ni origen español. TikTok: https://ignix.social/es/trends consultado; no se obtuvieron candidatos tecnológicos españoles con métricas suficientes.
+## Cinco candidatos emergentes — seguimiento semanal, no novedades de hoy
+Fuente secundaria consultada hoy: https://ignix.social/trends/instagram/ai (30/11).
+| Perfil | Tema | Vistas | Seguidores | Ratio del proveedor |
+|---|---|---:|---:|---:|
+| https://www.instagram.com/youhadmeatllm/ | Wi-Fi | 2,1 M | 11.500 | 186,5x |
+| https://www.instagram.com/aiwithterri/ | Memoria IA | 1,2 M | 11.800 | 103,2x |
+| https://www.instagram.com/tonistelk/ | Animación IA | 1,6 M | 19.000 | 84x |
+| https://www.instagram.com/mrcreates.ai/ | Edición IA | 1,5 M | 28.700 | 51,2x |
+| https://www.instagram.com/thehatgpt/ | Privacidad IA | 1,1 M | 25.500 | 43,9x |
+Enlaces a perfiles, no a Reels. Últimas tres filas conservadas del radar anterior, sin nueva comprobación individual. No hay métricas nativas, fechas individuales ni audiencia española confirmada. TikTok: búsqueda sin resultados tecnológicos suficientes; no se confirma ninguna tendencia nueva.
 
 ## Tres guiones originales
-1. Pantalla mate o brillante (30 s). 0–4: «¿Tu protector de pantalla te está robando calidad de imagen?» 4–22: «Pon dos móviles bajo la misma lámpara. Compara reflejos, nitidez y tacto. Un acabado mate puede reducir reflejos, pero también cambiar la percepción de la imagen. No retires capas instaladas de fábrica sin consultar al fabricante». 22–30: «¿Qué prefieres: menos reflejos o máxima nitidez?» Visual: lámpara, texto pequeño, huella.
-2. Ofertas después del Black Friday (30 s). 0–4: «¿Te perdiste el Black Friday? No compres todavía sin comparar». 4–23: «Ayer se publicó un Pixel 11 de 256 GB por 592 euros con cupón, frente a 799 en otra tienda. Son 207 euros de diferencia anunciada. Comprueba vendedor, garantía, envío y que el cupón siga funcionando». 23–30: «Guarda este vídeo antes de comprar regalos». Visual: capturas de precios fechadas; verificar antes de grabar.
-3. Wi-Fi lento (35 s). 0–4: «¿Tu internet va lento aunque pagues fibra rápida?» 4–27: «Haz una prueba cerca del router y otra en tu habitación. Si cambia mucho, puede ser cobertura o interferencias. Prueba las bandas de 2,4 y 5 GHz y compara. No necesitas contratar más velocidad sin saber dónde está el problema». 27–35: «¿En qué habitación te falla más?» Visual: dos pruebas reales, sin inventar resultados.
+1. Dots en España (35 s). 0–5: «ChatGPT acaba de anunciar un asistente que puede seguir trabajando cuando cierras el chat». 5–27: «Se llama Dot. Puedes darle un objetivo, por ejemplo vigilar el precio de un móvil, y revisar su actividad. Está llegando a Plus y Pro en España, pero el despliegue es gradual y requiere ser mayor de edad. Revisa los permisos antes de conectar tus cuentas». 27–35: «¿Qué tarea le encargarías?» Visual: anuncio oficial y pantalla propia si disponible; no simular acceso.
+2. Phishing personalizado (30 s). 0–4: «Que un correo sepa tu nombre no significa que sea legítimo». 4–24: «La IA puede ayudar a personalizar mensajes fraudulentos. Si recibes una petición inesperada, entra tú mismo en la web oficial, verifica el remitente por otro canal y nunca compartas códigos de acceso». 24–30: «Envíale esto a quien siempre abre los enlaces». Visual: correo ficticio rotulado, sin enlaces activos.
+3. Altavoces resistentes (30 s). 0–4: «¿Resistente al agua significa indestructible?» 4–24: «No. La clasificación IP describe pruebas concretas. Comprueba las condiciones del fabricante, evita agua salada y no cargues el altavoz mojado. Para comparar sonido, usa la misma canción y distancia». 24–30: «¿Qué altavoz quieres que compare?» Visual: ficha oficial y prueba de audio sin dañar equipos.
 
 ## Balance
-3 publicaciones fechadas con enlace individual y una señal adicional de portada. 5 candidatos virales secundarios, 5 emergentes secundarios de seguimiento, 0/10 métricas nativas verificadas, 3 guiones. Prioridad editorial: pantalla mate frente a brillante, por la nueva señal de Shorts y la facilidad de demostrarla. Informe parcial; no se rellenan datos ausentes.
+3 noticias fechadas, una con confirmación primaria; 5 candidatos virales secundarios (4 del índice reciente, 1 seguimiento), 5 emergentes semanales de seguimiento, 0/10 métricas nativas verificadas, 3 guiones. Prioridad: Dots en España, por novedad y confirmación oficial. Informe parcial; no inventar datos.
