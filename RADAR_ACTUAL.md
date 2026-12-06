@@ -1,31 +1,34 @@
-# Radar tecnológico — 05/12/2026
-Informe parcial. Ventana: 04/12 07:00–05/12 07:00 CET.
+# Radar tecnológico — 06/12/2026
+Informe parcial. Ventana: 05/12 07:00–06/12 07:00 CET.
 
 ## Actualidad
-- 04/12 10:40 — Qualcomm prepara un coprocesador para IA local en móviles, previsto para presentación en MWC. No hay rendimiento independiente ni fecha de venta confirmados. https://www.europapress.es/portaltic/gadgets/noticia-qualcomm-presentara-mwc-coprocesador-moviles-especifico-ejecutar-ia-agentica-local-20261204104005.html
-- 04/12 11:22 — Xataka informa de que la jornada 15 de LaLiga es exclusiva de Movistar, con acceso también para clientes de Orange con el paquete correspondiente; DAZN no ofrece esos encuentros de Primera. https://www.xataka.com/internet-y-television/da-igual-plan-futbol-que-pagues-dazn-esta-jornada-laliga-se-emite-al-completo-movistar-plus
-- 04/12 12:46 — Motorola Signature 27: Xataka anuncia precio oficial de 1.899 € y promoción con accesorios valorados en 628 €. Condiciones y disponibilidad sin comprobación comercial directa. https://www.xataka.com/seleccion/oficial-nuevo-motorola-signature-27-sale-a-venta-espana-dos-regalos-valorados-600-euros/amp
-- 04/12 11:30 — Xataka recoge ofertas de Mac mini M6 (955 €) y monitor Odyssey G3 (99 €). Precios publicados, no vigencia confirmada. https://www.xataka.com/seleccion/cazando-gangas-black-friday-ofertas-moviles-1-tb-ordenadores-apple-videojuegos/amp
-- 04/12 11:32 — Xataka Móvil recoge ofertas Android, entre ellas Xiaomi 17T por 519 €. https://www.xatakamovil.com/guias-de-compra/despues-black-friday-todavia-quedan-buenas-ofertas-samsung-xiaomi-motorola-cazando-gangas/amp
+- 05/12 10:30 CET — Cinco Días explica Create My Widget de Gemini en Pixel 10 y 11: creación de widgets mediante texto, inicialmente en inglés y para adultos. Es un tutorial sobre un despliegue anterior, no un lanzamiento de hoy. Disponibilidad española sin confirmar. https://cincodias.elpais.com/smartlife/smartphones/2026-12-05/pixel-crear-widget-inteligencia-artificial-google.html
+- 05/12 18:32 (portada de Xataka) — Historia del sensor CMOS desarrollado para cámaras espaciales y su relación con la fotografía móvil. Divulgación, no lanzamiento. https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles
+- 05/12 16:16 (portada de Xataka) — Orange y Ericsson prueban IA en la red comercial 5G SA en Madrid; Orange reporta mejoras de descarga superiores al 20% en la prueba, no garantía para todos los clientes. https://www.xataka.com/ (enlace individual no recuperado).
+- Contexto fuera de ventana: INE, 11/11/2026: 54,8% de personas de 16–74 años usó IA generativa en los tres meses anteriores. https://www.ine.es/dyngs/Prensa/es/TICH2026.htm
 
-## Shorts: cinco referencias de seguimiento
-Fuente secundaria https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech . La actualización del 5 todavía no se había ejecutado; datos del 4, no nuevos virales de hoy. Vistas globales; promedio diario desde publicación, no incremento 24h.
-Canal | tema | vistas | promedio/día | likes | duración | enlace (recuperado en informes previos)
-- Gizmo Rush Shorts | estabilización | 15,8 M | 6 M | 76.000 | 20 s | https://www.youtube.com/shorts/UeIs9cKcsS4
-- MOBOSI | historia familiar de móviles | 19,4 M | 3,4 M | 222.300 | 36 s | https://www.youtube.com/shorts/jyDQdn7N3L0
-- CarterPCs | película nanotexturizada | 12,2 M | 3,1 M | 286.300 | 43 s | https://www.youtube.com/shorts/12LCG1RtLwI
-- garczin | protector de pantalla | 7,4 M | 1,3 M | 83.600 | 15 s | https://www.youtube.com/shorts/-OLyEeb4SBI
-- BeluHistorias | renovación familiar de móviles | 4,5 M | 1,3 M | 55.200 | 32 s | https://www.youtube.com/shorts/x6q7gCMBibE
-Adaptaciones: prueba caminando, evolución de móviles familiares, comparación de acabados, prueba de reflejos, presupuesto familiar. No retirar capas de fábrica. No se han reproducido ni comprobado métricas nativas. La región ES de la lista no implica audiencia exclusivamente española.
+## Cinco oportunidades virales — Shorts
+Fuente secundaria actualizada 06/12: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech . 24 vídeos, 3 nuevas entradas, mediana 1,3 M vistas/día. Vistas globales, promedio desde publicación, no incremento 24h. Métricas nativas no verificadas.
+Canal | tema | vistas | promedio/día | likes | duración | antigüedad reportada | enlace
+- Gizmo Rush Shorts | estabilización de cámaras | 21,2 M | 4,7 M | 94.100 | 20 s | 4 días | https://www.youtube.com/shorts/UeIs9cKcsS4
+- CarterPCs | supuesto iPhone Duo | 3,4 M | 3,4 M | 78.700 | 22 s | ayer | https://www.youtube.com/shorts/i6XzRdRXSpc
+- pandapo | supuesto Galaxy S27 Ultra violeta | 3,8 M | 2,9 M | 13.800 | 11 s | ayer | https://www.youtube.com/shorts/wYUNQoUZh44
+- MOBOSI | evolución familiar de móviles | 21,1 M | 2,8 M | 233.700 | 36 s | 7 días | https://www.youtube.com/shorts/jyDQdn7N3L0
+- Elcaporale | móvil mojado | 2,7 M | 2,3 M | 47.200 | 58 s | ayer | https://www.youtube.com/shorts/ms-6SRN1NAc
+Adaptaciones: comparación caminando; explicar formatos plegables sin confirmar rumores; distinguir conceptos de productos reales; evolución de cámaras; consejos seguros ante humedad. No se han reproducido los vídeos; tres enlaces nuevos devuelven error de acceso directo. Los otros dos enlaces proceden del informe anterior.
 
 ## Reels y TikTok
-Ignix https://ignix.social/es/trends mantiene la semana del 30/11. Referencia de seguimiento: funda recargable iPhone, 6,4 M vistas, 135,1 veces seguidores, 33 s; perfil del informe anterior https://www.instagram.com/naranjosanchezisis/ . No se ha recuperado enlace individual ni verificado métricas nativas. No hay cinco emergentes nuevos verificables. TikTok: sin candidatos tecnológicos españoles con métricas suficientes; no extrapolar hashtags generales.
-Cinco propuestas editoriales (no tendencias verificadas): IA local frente a nube; coste real de regalos con móviles premium; monitores económicos; protectores mates; qué incluye cada suscripción de televisión.
+Fuente semanal 30/11: https://ignix.social/es/trends . Señales secundarias, no nuevas tendencias diarias:
+- @naranjosanchezisis: funda con batería, 6,4 M vistas, 47.500 seguidores, 135,1x, 33 s. https://www.instagram.com/naranjosanchezisis/
+- @youhadmeatllm: diagnóstico Wi-Fi con IA, 2,1 M vistas, 11.500 seguidores, 186,5x, 60 s. https://www.instagram.com/youhadmeatllm/
+- @theonlylace: encuadre de vídeos, 4,1 M vistas, 14.600 seguidores, 282,7x, 15 s. https://www.instagram.com/theonlylace/
+Sin enlaces individuales ni métricas nativas ni audiencia española confirmada. TikTok: el proveedor usa vídeos de EE. UU. para España; no se clasifican como tendencias españolas.
+Cinco propuestas editoriales, no emergentes verificadas: widgets personalizados, móvil mojado, encuadre con smartphone, funda con batería frente a powerbank, velocidad 5G real.
 
 ## Tres guiones originales
-1. IA local (30 s). 0–5: «¿Y si tu móvil pudiera ejecutar agentes de IA sin depender tanto de internet?» 5–22: «Qualcomm prepara un chip específico para esa tarea. La idea es ejecutar modelos más exigentes en el dispositivo, pero todavía faltan pruebas y fechas comerciales.» 22–30: «¿Preferirías una IA local o una en la nube?» Visuales: esquema móvil/nube, sin simular resultados.
-2. Regalos con móviles (30 s). 0–5: «¿Un móvil con más de 600 euros en regalos es realmente una ganga?» 5–22: «El nuevo Motorola se anuncia con accesorios de ese valor. Pero compara el precio final con otras tiendas y calcula cuánto pagarías tú por esos accesorios.» 22–30: «Si no los necesitas, no son ahorro real.» Visuales: precios publicados y calculadora.
-3. Monitor barato (30 s). 0–5: «¿Necesitas un monitor gaming caro?» 5–22: «Antes de comprar, compara resolución, frecuencia, conexiones y respuesta real. Tu ordenador también tiene que poder generar suficientes fotogramas.» 22–30: «No elijas solo por los hercios. ¿Qué presupuesto tienes?» Visuales: ajustes de pantalla y ficha técnica.
+1. Widgets IA (30 s). 0–5: ¿Y si pudieras diseñar tu propio widget escribiendo una frase? 5–22: Google está desplegando esta opción en algunos Pixel. Describe lo que quieres ver y revisa la vista previa. De momento tiene restricciones de idioma y edad. 22–30: ¿Qué widget crearías? Visuales: demostración real si disponible, no simular acceso.
+2. Móvil mojado (30 s). 0–5: ¿Se te ha mojado el móvil? No lo cargues. 5–22: Desconecta los cables, apágalo si es posible, seca el exterior y deja que se ventile. No uses arroz, calor ni introduzcas objetos en el puerto. Consulta las instrucciones del fabricante. 22–30: Guarda este vídeo. Visuales: móvil apagado, cable desconectado.
+3. 5G con IA (30 s). 0–5: ¿Puede la IA mejorar tu cobertura móvil? 5–22: Orange ha comunicado mejoras de velocidad superiores al 20% en una prueba con Ericsson en Madrid. Eso no significa que todos los móviles vayan a ganar esa velocidad. 22–30: ¿Qué velocidad consigues tú? Visuales: esquema de antena y prueba propia claramente identificada.
 
 ## Carencias
-Cinco publicaciones fechadas dentro de ventana, sin comprobación primaria independiente. Cinco referencias Shorts de seguimiento, cero nuevas confirmadas hoy, una señal Reels secundaria de seguimiento, cero emergentes plenamente verificados. Sin métricas nativas, comentarios, compartidos, seguidores de Shorts ni crecimiento 24h. Prioridad editorial: IA local, por novedad y utilidad; las valoraciones no son predicciones de alcance.
+Tres publicaciones recientes (una sin enlace individual), ninguna confirmación primaria independiente de los nuevos despliegues. Cinco candidatos Shorts secundarios, tres referencias Reels semanales, cero emergentes plenamente verificados. Sin métricas nativas, comentarios, compartidos, seguidores Shorts ni crecimiento 24h. Prioridad editorial: widgets y móvil mojado. No se inventan datos.
