@@ -1,32 +1,44 @@
-# Radar tecnológico — 10 de diciembre de 2026
-Ventana editorial: 9/12 07:00–10/12 07:00, España. Informe parcial.
+# Radar tecnológico — 11 de diciembre de 2026
 
-## Actualidad
-- Honor Magic9 Pro Max: presentación española, dos sensores de 200 MP y colaboración ARRI; batería de 8.000 mAh. Desde 1.499 €, disponibilidad anunciada para el 14 de enero. Especificaciones anunciadas, no pruebas independientes. Europa Press, 9/12 10:59: https://www.europapress.es/portaltic/gadgets/noticia-honor-magic9-pro-max-trae-cine-smartphones-sistema-camara-dual-200-mp-desarrollado-arri-20261209105955.html
-- Canva Cora: agente para crear y editar proyectos en la plataforma. Europa Press, 9/12 15:28: https://www.europapress.es/portaltic/software/noticia-canva-presenta-cora-nuevo-agente-ia-unifica-creacion-edicion-disenos-toda-plataforma-20261209152850.html . Despliegue ya recogido el 8/12: https://www.20minutos.es/tecnologia/aplicaciones/canva-lanza-herramienta-cora-espana-disenar-proyectos-completos-no-usas-ordenador_7069924_0.html
-- Dots de ChatGPT: tutorial de configuración y usos, no nuevo lanzamiento. Xataka, 9/12 16:00: https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia/amp
-- Ofertas navideñas: Switch 2 a 339,32 € y DJI Osmo Action 6 a 294,39 €, precios publicados sujetos a cupón y pago con Scalapay, no comprobados en tienda. Xataka, 9/12 17:16 hora española: https://www.xataka.com/seleccion/mejores-ofertas-promo-navidad-aliexpress-hoy-9-diciembre-consolas-relojes-garmin-envio-espana
+Informe parcial. Ventana editorial: 10 de diciembre 07:00 a 11 de diciembre 07:00 CET (Europe/Madrid). El ranking de Shorts corresponde a una consulta posterior al cierre y no mide lo ocurrido en esas 24 horas.
 
-## Cinco referencias virales
-Fuente secundaria abierta, captura del 9/12: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
-Canal | tema | vistas globales | promedio diario | likes | duración
-- CarterPCs | resistencia de pantalla frente a llaves | 4,6 M | 3,8 M | 66.200 | 25 s | enlace individual no recuperado.
-- Gizmo Rush Shorts | estabilización | 22 M | 2,8 M | 96.500 | 20 s | https://www.youtube.com/shorts/UeIs9cKcsS4
-- Pygmallionaire | personalización artística de teclado | 11 M | 1,4 M | 48.000 | 11 s | enlace individual no recuperado.
-- Elcaporale | móvil mojado | 4,9 M | 1,1 M | 80.500 | 58 s | https://www.youtube.com/shorts/ms-6SRN1NAc
-- garczin | protector de pantalla | 9,1 M | 850.900 | 105.300 | 15 s | https://www.youtube.com/shorts/-OLyEeb4SBI
-Selección editorial, no ranking estricto. Enlaces individuales de seguimiento no revalidados. Promedio desde publicación, no incremento 24h. Otra captura indexada difiere; se usa la página abierta de forma consistente. 24 vídeos, mediana 1,3 M/día, 3 nuevas entradas.
+## Lo más útil para Darconatecla
 
-## TikTok, Reels y emergentes
-Fuente semanal del 7/12: https://ignix.social/es/trends
-- TikTok España: #spotifywrapped, 66,2 M vistas de hashtag; no son vistas individuales ni datos diarios.
-- Instagram: @piero.ia, conectores de Claude, 1,5 M vistas, 27.400 seguidores, 54,7x, 61 s. https://www.instagram.com/piero.ia/ . Seguimiento semanal, no nuevo descubrimiento; enlace individual y métricas nativas pendientes.
-Se excluye el resumen mensual fechado el 13/12 por ser posterior al informe. Cero emergentes plenamente verificados. Ideas editoriales alternativas: Canva Cora frente a diseño manual; vídeo móvil nocturno; protectores y resistencia; teclados personalizados; ofertas navideñas con condiciones transparentes.
+1. **Gemini crece en España:** una comparativa con datos locales es la primera pieza que grabaría.
+2. **Huawei presenta un reloj ultrafino y un plegable:** buen tema visual, sin adelantar precios ni fechas para España.
+3. **Samsung frente a iPhone por sus sonidos:** prueba a ciegas con grabaciones propias, inspirada en una señal secundaria de Shorts.
+
+## Actualidad dentro de la ventana
+
+- **Gemini triplica su audiencia en España (10/12, 15:08 CET).** [GfK DAM](https://gfkespana.es/blog/wrapped-digital-gfkdam-2026) estima 8,8 millones de usuarios únicos mensuales para Gemini (+211 %), frente a 19,5 millones de ChatGPT. No son descargas ni cuota de mercado. [Publicación fechada](https://www.europapress.es/portaltic/sector/noticia-gemini-triplica-audiencia-espana-chatgpt-lidera-195-millones-usuarios-20261210150820.html).
+- **Huawei presenta el Pura X Max y el Watch Air en Estambul (10/12, 15:29 CET).** La [presentación de Huawei](https://consumer.huawei.com/en/press/events/2026/huawei-innovative-product-launch-december-10/) confirma ambos productos. [Europa Press](https://www.europapress.es/portaltic/gadgets/noticia-huawei-traera-espana-nuevo-reloj-watch-air-anuncia-lanzamiento-internacional-pura-max-20261210152952.html) informa de que el reloj llegará a España; precio y fecha local sin confirmar.
+- **Muse amplía integraciones (10/12, 13:05 CET).** [Europa Press](https://www.europapress.es/portaltic/socialmedia/noticia-muse-agente-personal-ia-meta-ya-funciona-messenger-facebook-20261210130538.html) recoge la incorporación de Facebook y Messenger. No está confirmado que esas dos integraciones estén activas en España.
+
+## Cinco referencias de YouTube Shorts
+
+Fuente: [Veedio, ciencia y tecnología, consulta del 11/12](https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech). Vistas globales y likes reportados por un tercero; no verificados en YouTube. Antigüedad aproximada según el ranking. Sin comprobar fecha exacta, gancho, comentarios, compartidos, audiencia española ni incrementos en 24 horas. Son candidatos editoriales, no cinco virales nuevos confirmados.
+
+| Creador y vídeo | Duración · antigüedad | Vistas · likes | Adaptación original |
+|---|---|---|---|
+| [3DArt: sonidos Samsung/iPhone](https://www.youtube.com/shorts/eX9trFdTIao) | 18 s · 3 días | 7,8 M · 30.000 | Prueba a ciegas, con grabaciones propias. |
+| [Marques Brownlee: 10 Gbps](https://www.youtube.com/shorts/E-LHnS-93Do) | 1:33 · 1 día | 1,5 M · 52.200 | Medir cable y Wi-Fi con el mismo equipo y servidor. |
+| [Soy Tropi: árbol con código](https://www.youtube.com/shorts/-f6z5aV3dT8) | 16 s · 7 días | 6,7 M · 56.100 | Crear una animación navideña propia. |
+| [nux GADGETS: morse](https://www.youtube.com/shorts/ZQUwlAjWKZA) | 12 s · 9 días | 10,1 M · 121.300 | Reto de adivinar una señal grabada para el vídeo. |
+| [Jerome Dev Lab: robot de escritorio](https://www.youtube.com/shorts/F7s5bLpfOPI) | 11 s · 6 días | 6,9 M · 28.100 | Probar dos usos reales con un gadget propio. |
+
+## TikTok, Reels y creadores emergentes
+
+No se verificaron nuevas referencias individuales de TikTok o Reels ni cinco creadores emergentes. [@ai.georg](https://www.instagram.com/ai.georg/) queda como referencia de seguimiento sobre vídeo con IA según [Ignix](https://ignix.social/es/trends/instagram); sin enlace al Reel ni métricas nativas contrastadas. No se cuenta como descubrimiento nuevo.
+
+## Continuidad fuera de ventana
+
+- [eSIM de Movistar](https://www.telefonica.com/es/sala-comunicacion/prensa/esimflag-supera-el-medio-millon-de-bonos-de-datos-para-viajes-desde-su-lanzamiento/): anuncio del 3/12. Para un tutorial de viaje, comprobar las condiciones aplicables antes de hablar de gratuidad.
+- [Prueba de IA en la red 5G de Orange](https://www.orange.es/static/pdf/20261203-IA-nativa-RAN-OSP.pdf): anuncio del 3/12. Las mejoras de una prueba no garantizan la misma velocidad para cada cliente.
 
 ## Tres guiones
-1. (30 s) ¿Puede un móvil grabar como una cámara de cine? Honor presenta en España su Magic9 Pro Max con tecnología de imagen ARRI. Pero dos cámaras de 200 megapíxeles no garantizan mejores vídeos. Compararía estabilización, color y ruido de noche antes de pagar 1.499 euros. Visual: prueba propia cuando esté disponible.
-2. (30 s) ¿Puede Canva diseñar por ti? Su nuevo agente Cora promete ayudarte a crear y modificar proyectos. Voy a darle el mismo encargo que haría manualmente: un cartel, con los mismos colores y texto. Compararé tiempo, errores y resultado. Visual: captura real si hay acceso.
-3. (30 s) ¿Las llaves pueden rayar tu móvil? No hace falta destrozar tu pantalla para averiguarlo. Comprueba el material del cristal, utiliza un protector compatible y evita llevar arena o partículas abrasivas en el bolsillo. Visual: demostración con protector de repuesto, no con el teléfono.
 
-## Carencias
-Cuatro publicaciones recientes, cinco referencias virales secundarias, una referencia emergente semanal y cero emergentes plenamente verificados. Sin métricas nativas, comentarios, compartidos, seguidores de Shorts ni crecimiento real 24h. No se inventan datos. Prioridad editorial: Cora y fotografía móvil.
+1. **¿Gemini está alcanzando a ChatGPT en España?** «Gemini ha más que triplicado su audiencia: 8,8 millones de usuarios únicos mensuales frente a 19,5 millones de ChatGPT, según GfK DAM. Pongo las dos cifras en la misma escala para que se vea cuánto ha crecido y cuánto le queda. ¿Cuál abres tú primero?».
+2. **¿Samsung o iPhone? Adivina el sonido.** «Escucha estos tres sonidos sin mirar la pantalla. Te doy un segundo para adivinar de qué móvil sale cada uno y luego te enseño la respuesta. ¿Cuántos acertaste?». Grabar los sonidos con los dispositivos propios.
+3. **¿Tu Wi-Fi va lento o es tu conexión?** «Voy a medir la velocidad con el mismo portátil y el mismo servidor: primero por cable, luego al lado del router y por último en la habitación donde va peor. ¿En qué habitación te falla a ti?».
+
+Balance: tres noticias con publicación fechada dentro de la ventana, cinco referencias secundarias de Shorts, cero nuevas fichas emergentes verificadas y tres guiones originales.
