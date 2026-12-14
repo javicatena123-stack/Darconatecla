@@ -1,46 +1,58 @@
-# Radar tecnológico — 13 de diciembre de 2026
+# Radar tecnológico — 14 de diciembre de 2026
 
-Informe parcial. Ventana editorial: 12 dic 07:00–13 dic 07:00 CET.
+Informe parcial. Ventana editorial: 13 de diciembre 07:00 a 14 de diciembre 07:00 CET (Europe/Madrid). Las señales sociales de abajo se consultaron después del cierre.
 
-## Actualidad
-MovilZona (https://www.movilzona.es/noticias/) indexa el 12 de diciembre:
-- 13:34: compatibilidad AirDrop mediante Quick Share en Galaxy A56/A57 con One UI 9, según el medio. Verificar actualización y disponibilidad antes de grabar.
-- 10:31: tutorial para recuperar vídeos vistos en TikTok mediante el historial.
-- 12:04: posible cambio de procesadores Samsung; rumor, no lanzamiento confirmado.
-La página abierta devuelve una captura anterior; faltan enlaces individuales y confirmación primaria. No se contabilizan como noticias plenamente verificadas.
+## Prioridades editoriales
+1. Probar la estabilización nocturna con dos móviles propios.
+2. Comparar instrucciones de ChatGPT y Claude con el mismo generador de vídeo.
+3. Probar un gadget económico con un criterio concreto, como resistencia o facilidad de uso, sin repetir pruebas destructivas.
 
-## Shorts: cinco referencias
-Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech — captura abierta del 12 dic. Vistas globales; promedio diario desde publicación, no incremento en 24 h. La indexación del 13 dic difiere; se usa una sola captura coherente.
+## Noticias y contexto
+No se recuperaron noticias con fecha y hora suficientemente verificadas para la ventana estricta.
 
-| Canal / tema | Vistas | Vistas/día | Likes | Duración | Enlace |
-|---|---:|---:|---:|---:|---|
-| Gizmo Rush Shorts / estabilización Samsung-Vivo | 8,3 M | 2,9 M | 31.100 | 19 s | ranking |
-| 3DArt / sonidos Samsung-Apple | 8,5 M | 2,2 M | 32.600 | 18 s | https://www.youtube.com/shorts/eX9trFdTIao |
-| Tech1769 / pantallas | 13 M | 2,2 M | ocultos | 15 s | https://www.youtube.com/shorts/NM3le-tu4Lg |
-| Pygmallionaire / teclado artístico | 12,1 M | 1,2 M | 52.200 | 11 s | https://www.youtube.com/shorts/uqp4MM76KP4 |
-| Soy Tropi / árbol navideño con código | 7 M | 836.200 | 59.200 | 16 s | ranking |
+**Seguimiento: agentes externos en WhatsApp.** [Notebookcheck publicó el 13/12](https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html), sin hora contrastada para la ventana, que Instinct esperaba perder acceso a WhatsApp el 14/12 en muchos mercados. La fecha se atribuye al fundador de Instinct, no a Meta. En la UE, la [decisión provisional de la Comisión Europea](https://ec.europa.eu/competition/antitrust/cases1/202643/AT_41034_1087.pdf#page=94) se refiere al acceso a la API de WhatsApp Business de asistentes de IA generalistas de terceros. No afecta al uso normal de grupos ni garantiza la disponibilidad de un bot concreto.
 
-Selección editorial, no top cinco estricto. Enlaces individuales de seguimiento no revalidados; dos pendientes. Mediana del ranking: 1,1 M/día, 24 vídeos, 20 s de duración mediana.
+## Cinco referencias de YouTube Shorts
+[Veedio: clasificación española de ciencia y tecnología del 14/12](https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech). Captura consultada después del cierre. Los totales son globales y las vistas por día son medias desde publicación, no crecimiento en las últimas 24 horas. No se verificaron fechas exactas, audiencia en España, ganchos, comentarios, compartidos ni métricas nativas.
 
-## Reels y TikTok
-Fuente: https://ignix.social/es/trends/2026-12 (actualización 13 dic, hora no disponible; acumulado mensual, no últimas 24 h).
-- Instagram @ai.georg: comparativa de prompts para vídeo IA, 18 M vistas, 11.600 seguidores, 20 s; referencia anterior, no nueva. https://www.instagram.com/ai.georg/
-- TikTok @aitrendz.xyz: plano continuo IA, 27,6 M vistas, 113.000 seguidores, 30 s. https://www.tiktok.com/@aitrendz.xyz
-- TikTok @construyendoia: preguntas sobre memoria de ChatGPT, 2,7 M vistas, 236.000 seguidores, 47 s. https://www.tiktok.com/@construyendoia
-- TikTok @asr_store_: gadgets, 3,6 M vistas, 68.100 seguidores, 67 s. https://www.tiktok.com/@asr_store_ (posible contenido comercial).
-No hay enlaces individuales ni métricas nativas o audiencia española confirmada. Hashtag español #spotifywrapped: 66,2 M según el mismo agregador; no es una métrica de vídeo individual. No se confirman cinco emergentes.
+| Creador y tema | Duración | Vistas totales · media diaria · likes | Adaptación original |
+|---|---:|---|---|
+| [Satisfy3Dverse: sonidos de notificación](https://www.youtube.com/shorts/mTaOVMVv9wM) | 19 s | 8,2 M · 8,2 M · 33.500 | Adivinar el teléfono con sonidos grabados en casa. |
+| [CarterPCs: arena en un plegable](https://www.youtube.com/shorts/PBljpeuJBr0) | 28 s | 3,9 M · 3,3 M · 119.700 | Explicar la resistencia al polvo sin dañar un dispositivo. |
+| [DN Shorts: reacciones a un supuesto plegable](https://www.youtube.com/shorts/0MEhpo5RPnw) | 32 s | 7,7 M · 3,1 M · no visibles | Comparar conceptos con anuncios oficiales; no presentar el supuesto móvil como real. |
+| [Gizmo Rush: estabilización de cámaras](https://www.youtube.com/shorts/EgiLIASJmYM) | 19 s | 12,1 M · 2,3 M · 42.800 | Grabar el mismo recorrido nocturno con dos móviles. |
+| [Tech1769: comparación de pantallas](https://www.youtube.com/shorts/NM3le-tu4Lg) | 15 s | 15,6 M · 1,9 M · 181.300 | Comparar legibilidad al sol con el mismo contenido y brillo documentado. |
 
-## Oportunidades editoriales (no emergentes verificadas)
-1. Compartir archivos Android-iPhone.
-2. Recuperar vídeos vistos en TikTok.
-3. Comparativa de estabilización Samsung-Vivo.
-4. Árbol navideño programado.
-5. Comparativa de sonidos de notificaciones.
+## TikTok, Reels y emergentes
+[Ignix: hashtags de TikTok en España](https://ignix.social/es/trends/hashtags/es) aporta pistas semanales, no resultados nativos de creadores. [@aiagentgeorg en Instagram](https://www.instagram.com/aiagentgeorg/) y [@aitrendz.xyz en TikTok](https://www.tiktok.com/@aitrendz.xyz) quedan como referencias sobre vídeo con IA, sin enlace individual, métricas nativas ni audiencia española confirmadas. No se contabilizan como nuevos emergentes verificados. Otras propuestas editoriales: un móvil económico para gaming o una demostración de IA local.
 
-## Tres guiones
-1. (30 s) ¿Puedes enviar fotos de un Samsung a un iPhone sin aplicaciones extra? MovilZona informa de compatibilidad en A56 y A57. Comprueba tu versión y los ajustes de Quick Share. Voy a probarlo con una foto propia y comprobar si conserva la calidad.
-2. (25 s) ¿Has perdido un vídeo de TikTok que querías volver a ver? Busca el historial de visualizaciones en los ajustes de actividad de tu cuenta. Si aparece, podrás localizar vídeos recientes. Guarda este truco para la próxima vez.
-3. (30 s) ¿Qué móvil estabiliza mejor? Grabo el mismo recorrido con dos teléfonos, misma resolución y fotogramas por segundo. Comparamos vibraciones, recorte y detalle. ¿Cuál elegirías?
+## Tres guiones listos para grabar
+**Guion 1 — ¿Qué móvil graba mejor de noche?**
 
-## Carencias
-0 noticias con confirmación primaria; 3 referencias periodísticas indexadas; 5 referencias virales secundarias; 0 emergentes plenamente verificados; 0 métricas nativas. Faltan comentarios, compartidos, crecimiento real, enlaces individuales y geografía de audiencia. No se inventan cifras. Prioridad editorial: demostración de transferencia de archivos si se confirma la función; alternativa: comparativa de estabilización.
+30 segundos · Prioridad de hoy
+
+«Todos los móviles parecen grabar bien de día, pero ¿qué pasa cuando llega la noche? Voy a grabar el mismo recorrido con dos teléfonos, utilizando exactamente la misma resolución. Fíjate en las vibraciones, el ruido y la calidad de imagen. ¿Con cuál te quedarías?».
+
+Visuales: pantalla dividida con grabaciones simultáneas.
+
+---
+
+**Guion 2 — ChatGPT contra Claude**
+
+30 segundos · Inteligencia artificial
+
+«Voy a pedirle a ChatGPT y a Claude que escriban una instrucción para generar exactamente el mismo vídeo. Utilizaré el mismo generador y solamente un intento por cada uno. Sin retocar absolutamente nada. ¿Cuál conseguirá el mejor resultado?».
+
+Visuales: instrucciones originales y resultados enfrentados.
+
+---
+
+**Guion 3 — ¿Merecen la pena los gadgets baratos?**
+
+30 segundos · Tecnología de consumo
+
+«Este gadget promete hacer lo mismo que uno mucho más caro. Pero ¿realmente funciona? Vamos a comprobar la calidad, la facilidad de uso y si cumple lo que anuncia. Porque barato no siempre significa que estés ahorrando dinero».
+
+Visuales: desembalaje, prueba real y valoración final.
+
+**Balance:** 0 noticias con hora verificada dentro de ventana, 1 tema de seguimiento editorial, 5 referencias secundarias de Shorts, 0/5 emergentes verificados y 3 guiones originales.
