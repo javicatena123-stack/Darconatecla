@@ -1,42 +1,40 @@
-# Radar tecnológico — 15 de diciembre de 2026
+# Radar tecnológico — 16 de diciembre de 2026
 
-Informe parcial. Ventana editorial: 14 diciembre 07:00 a 15 diciembre 07:00 CET. Consulta posterior al cierre.
+Ventana editorial: 15/12 07:00–16/12 07:00 CET. Informe parcial.
 
 ## Noticias
-- Redsys: unas 500.000 tarjetas potencialmente afectadas, según Xataka (14/12, 23:53 CET). No equivale a fraude confirmado; la empresa indica que Bizum y datáfonos quedaron fuera. Revisar movimientos y contactar con el banco por canales oficiales. https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana
-- Caídas de WhatsApp, Instagram y Facebook: recuperación progresiva el lunes; publicación 14/12, 10:00 CET. https://www.xataka.com/aplicaciones/whatsapp-instagram-facebook-han-estado-caidos-durante-horas-han-afectado-a-miles-usuarios-todo-mundo/amp
-- Filtración relacionada con Ryanair y Wizz Air: riesgo de mensajes fraudulentos personalizados; 14/12, 16:04. https://www.xataka.com/seguridad/filtracion-datos-ha-golpeado-a-ryanair-wizz-air-para-pasajeros-verdadero-problema-acaba-empezar/amp
-- Canva Cora: análisis del coste de ofrecer IA y del regreso de su herramienta; 14/12, 13:48 CET. No es un lanzamiento nuevo. https://www.xataka.com/empresas-y-economia/canva-tuvo-exito-su-ia-que-tuvo-que-apagarla-ahora-vuelve-suya-propia
-Fuentes periodísticas, sin contraste primario independiente.
+- iOS 27.3: El Nacional, 15/12 11:11, informa de más de cien correcciones de seguridad. https://www.elnacional.cat/es/tecnologia/ios-273-no-solo-trae-novedades-soluciona-mas-100-errores-seguridad-iphone_1740501_102.html
+- Siri AI: El Nacional, 15/12 12:42, repasa sus posibilidades. Apple confirma que Siri AI sigue sin estar disponible en iPhone en la UE, aunque sí en macOS y visionOS. https://www.elnacional.cat/es/tecnologia/que-puedes-hacer-con-siri-ai-apple-comparte-7-utiles-cosas-puedes-probar_1740594_102.html
+- Contexto primario de ambas noticias: anuncio de Apple del 14/12, fuera de la ventana; no es un nuevo lanzamiento de hoy. https://www.apple.com/es/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/
+- Compra navideña de reacondicionados: Xataka, 15/12 10:39 CET, contenido patrocinado por Back Market, no noticia independiente ni verificación de precios. https://www.xataka.com/n/tecnologia-rebajada-nueve-productos-deseados-al-mejor-precio
 
-## Cinco referencias virales
-Fuente secundaria, captura del 14/12: https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech
-Autor | Tema | Vistas totales | Promedio diario | Likes | Duración
+## Shorts: referencias virales
+Fuente secundaria del 15/12: https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech
+Autor | Tema | Vistas | Promedio diario | Likes | Duración
 ---|---|---:|---:|---:|---:
-Satisfy3Dverse | Sonidos de notificación animados | 8,2 M | 8,2 M | 33.500 | 19 s
-CarterPCs | Arena y móvil plegable | 3,9 M | 3,3 M | 119.700 | 28 s
-Gizmo Rush Shorts | Estabilización Samsung/Vivo | 12,1 M | 2,3 M | 42.800 | 19 s
-Tech1769 | Comparativa de pantallas | 15,6 M | 1,9 M | 181.300 | 15 s
-COREMC | iPhone frente a Samsung | 8,6 M | 1,8 M | 99.400 | 27 s
+Satisfy3Dverse | Notificaciones animadas | 11,6 M | 5,7 M | 45.700 | 19 s
+CarterPCs | Nombres alternativos para AirPods | 4,2 M | 3,4 M | 118.200 | 20 s
+DN Shorts | Sorpresas iPhone Duo | 9,3 M | 2,6 M | Ocultos | 32 s
+Gizmo Rush Shorts | Estabilización Samsung/Vivo | 12,2 M | 1,9 M | 43.100 | 19 s
 
-Selección editorial, no top cinco estricto. Vistas globales, promedio desde publicación, no incremento de 24 horas. Enlaces individuales, seguidores, comentarios, compartidos y métricas nativas no recuperados. No confirmar modelos a partir de títulos. La captura del 15/12 señala un ascenso de ocho posiciones de un vídeo sobre problemas de carga: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
+Quinta ficha no recuperada con detalle suficiente. Actualización del 16/12: 24 vídeos, cinco nuevas entradas, mediana 1,2 M/día, líder 5,2 M/día. https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
+Vistas globales; promedios desde publicación, no incrementos de 24 horas. Sin enlaces individuales nuevos ni métricas nativas, comentarios, compartidos o seguidores. No inferir especificaciones de productos a partir de títulos.
 
 ## TikTok y Reels
-TikTok España, últimos siete días, fuente secundaria del 14/12: #temufinds 4 M vistas, 4.200 publicaciones, +105%; #shoptemu 1,6 M, 1.200 publicaciones, +73%; #privacidad 1,5 M, 509 publicaciones, -35%. https://ignix.social/es/trends/hashtags/es
-Referencia internacional TikTok: @tranvukhang09, objetivo fotográfico Sigma, 29,7 M vistas, 56.100 seguidores, 21 s (aprox. 529 veces seguidores). https://www.tiktok.com/@tranvukhang09 — perfil, no vídeo individual. Ignix usa clasificación estadounidense para vídeos TikTok; no demuestra audiencia española. https://ignix.social/es/trends
-Reels tecnológicos nuevos verificables: ninguno recuperado. Se excluye la recopilación mensual fechada el 20/12 por ser posterior al informe.
+TikTok España: #mobilelegends, 7,5 M vistas semanales según Ignix, semana del 14/12. https://ignix.social/trends/hashtags/es
+No se recuperaron vídeos tecnológicos individuales nuevos de TikTok ni Reels con métricas verificables. Se excluye la recopilación mensual fechada el 20/12 por ser posterior al informe. https://ignix.social/es/trends/2026-12
 
-## Cinco ideas emergentes editoriales (no tendencias verificadas)
-1. Alertas bancarias y seguridad tras Redsys.
-2. Diagnóstico de problemas de carga sin introducir objetos en el puerto.
-3. Sonidos de notificación: reto a ciegas.
-4. Gadgets navideños económicos: prueba real.
-5. Objetivos fotográficos frente al zoom digital.
+## Cinco ideas editoriales (no emergentes verificadas)
+1. Qué funciones de iOS 27.3 llegan realmente a España.
+2. Actualizaciones de seguridad frente a novedades visuales.
+3. Nombres alternativos para auriculares: reto de humor.
+4. Comparativa de estabilización nocturna.
+5. Cómo comprobar batería, garantía y precio de un reacondicionado.
 
 ## Tres guiones
-1. Redsys (30 s): «Se ha informado de una brecha que podría afectar a unas 500.000 tarjetas. Eso no significa que todas hayan sufrido cargos fraudulentos. Revisa tus movimientos, activa avisos y contacta con tu banco desde su aplicación oficial si detectas algo raro. No pulses enlaces de mensajes que te pidan verificar tu tarjeta». Visual: ajustes de avisos, sin mostrar datos personales.
-2. Notificaciones (20 s): «¿Reconoces tu móvil solo por el sonido? Escucha estos tres avisos sin mirar la pantalla. Ahora te enseño de qué dispositivo es cada uno. ¿Cuántos has acertado?». Visual: grabaciones propias y revelación.
-3. Carga (30 s): «¿Tu móvil no carga? Antes de comprar otro, prueba un cable y cargador compatibles que sepas que funcionan. Si aparece un aviso de humedad, desconecta el cable y sigue las instrucciones del fabricante. No introduzcas objetos metálicos en el puerto». Visual: prueba controlada.
+1. iOS (30 s): «¿Has actualizado tu iPhone? iOS 27.3 trae cambios de seguridad y novedades, pero no todas las funciones de Siri AI están disponibles en España. Entra en Ajustes, General y Actualización de software para comprobar tu versión». Visual: grabación propia de ajustes.
+2. AirPods (20 s): «Si no se llamaran AirPods, ¿qué nombre les pondrías? He preparado tres opciones. Vota tu favorita y deja la tuya en comentarios». Visual: auriculares propios y textos originales.
+3. Reacondicionados (30 s): «Antes de regalar un móvil reacondicionado, comprueba tres cosas: estado de batería, garantía y precio frente al mismo modelo nuevo. No te quedes solo con el porcentaje de descuento». Visual: comparación real de fichas comerciales.
 
 ## Balance
-4 publicaciones fechadas, 5 referencias virales secundarias, 0 emergentes plenamente verificados, 1 referencia internacional parcial, 3 guiones. Sin métricas nativas ni enlaces individuales nuevos. Prioridad editorial: Redsys por relevancia española, seguido del reto de sonidos. No se inventan datos.
+Dos publicaciones periodísticas recientes sobre un mismo lanzamiento anterior, una pieza patrocinada separada, cuatro referencias virales secundarias de cinco, cero emergentes verificadas de cinco, tres guiones. Prioridad: explicar las restricciones de Siri AI en España. No se inventan datos.
