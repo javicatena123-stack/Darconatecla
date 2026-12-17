@@ -1,40 +1,42 @@
-# Radar tecnológico — 16 de diciembre de 2026
+# Radar tecnológico — 17 de diciembre de 2026
 
-Ventana editorial: 15/12 07:00–16/12 07:00 CET. Informe parcial.
+Ventana editorial: 16/12 07:00–17/12 07:00 CET. Informe parcial.
 
 ## Noticias
-- iOS 27.3: El Nacional, 15/12 11:11, informa de más de cien correcciones de seguridad. https://www.elnacional.cat/es/tecnologia/ios-273-no-solo-trae-novedades-soluciona-mas-100-errores-seguridad-iphone_1740501_102.html
-- Siri AI: El Nacional, 15/12 12:42, repasa sus posibilidades. Apple confirma que Siri AI sigue sin estar disponible en iPhone en la UE, aunque sí en macOS y visionOS. https://www.elnacional.cat/es/tecnologia/que-puedes-hacer-con-siri-ai-apple-comparte-7-utiles-cosas-puedes-probar_1740594_102.html
-- Contexto primario de ambas noticias: anuncio de Apple del 14/12, fuera de la ventana; no es un nuevo lanzamiento de hoy. https://www.apple.com/es/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/
-- Compra navideña de reacondicionados: Xataka, 15/12 10:39 CET, contenido patrocinado por Back Market, no noticia independiente ni verificación de precios. https://www.xataka.com/n/tecnologia-rebajada-nueve-productos-deseados-al-mejor-precio
+- Wallapop: Madrid Actual, 16/12 09:42, actualizado 11:06, recoge advertencias sobre falsos compradores que desvían pagos a páginas fraudulentas. Mantener conversaciones y pagos dentro de la plataforma; si se han facilitado datos bancarios, contactar con el banco. https://www.madridactual.es/sociedad/tecnologia/incibe-estafa-vendedores-wallapop-20261216-8134025.html
+- Google Lyria 4: Madrid Actual indexa una publicación del 16/12 12:09 sobre generación musical con IA. Pendiente de artículo individual y anuncio oficial; no contabilizada como lanzamiento verificado. https://www.madridactual.es/sociedad/tecnologia/
+- No se han recuperado más noticias de consumo suficientemente verificadas; se excluyen comunicados comerciales y noticias empresariales sin utilidad directa.
 
-## Shorts: referencias virales
-Fuente secundaria del 15/12: https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech
+## Cinco referencias virales
+Fuente secundaria: https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech (captura abierta del 16/12).
 Autor | Tema | Vistas | Promedio diario | Likes | Duración
 ---|---|---:|---:|---:|---:
-Satisfy3Dverse | Notificaciones animadas | 11,6 M | 5,7 M | 45.700 | 19 s
-CarterPCs | Nombres alternativos para AirPods | 4,2 M | 3,4 M | 118.200 | 20 s
-DN Shorts | Sorpresas iPhone Duo | 9,3 M | 2,6 M | Ocultos | 32 s
-Gizmo Rush Shorts | Estabilización Samsung/Vivo | 12,2 M | 1,9 M | 43.100 | 19 s
+Satisfy3Dverse | Notificaciones animadas | 14,3 M | 4,6 M | 54.300 | 19 s
+Filmy Xplain | Cómo funcionan los enchufes | 7,7 M | 3,7 M | 34.300 | 25 s
+qasi | Humor sobre quedarse sin ordenador | 2,4 M | 2,4 M | 57.900 | 41 s
 
-Quinta ficha no recuperada con detalle suficiente. Actualización del 16/12: 24 vídeos, cinco nuevas entradas, mediana 1,2 M/día, líder 5,2 M/día. https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
-Vistas globales; promedios desde publicación, no incrementos de 24 horas. Sin enlaces individuales nuevos ni métricas nativas, comentarios, compartidos o seguidores. No inferir especificaciones de productos a partir de títulos.
+Referencias adicionales de otra captura, sin mezclar cifras del mismo vídeo:
+- CarterPCs: nombres alternativos para AirPods, 5 M vistas, 2,5 M/día, 137.900 likes, 20 s (captura indexada de la edición española).
+- Arianne: unboxing iPhone 5s, 1 M vistas, 840.800/día, 52.400 likes, 65 s. https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech (edición inglesa del 16/12).
+Vistas globales; promedios desde publicación, no incrementos de 24 h. Enlaces individuales, seguidores, comentarios y compartidos no recuperados. Métricas nativas no verificadas. No manipular instalaciones eléctricas para grabar.
+Seguimiento: notificaciones pasan de 11,6 M (15/12, informe anterior) a 14,3 M (+23,3% entre capturas, no intervalo exacto).
 
 ## TikTok y Reels
-TikTok España: #mobilelegends, 7,5 M vistas semanales según Ignix, semana del 14/12. https://ignix.social/trends/hashtags/es
-No se recuperaron vídeos tecnológicos individuales nuevos de TikTok ni Reels con métricas verificables. Se excluye la recopilación mensual fechada el 20/12 por ser posterior al informe. https://ignix.social/es/trends/2026-12
+https://ignix.social/es/trends/tiktok — actualización 16/12; los vídeos corresponden a EEUU, no España. No se recuperaron referencias tecnológicas individuales verificables.
+https://ignix.social/es/trends/instagram — referencia internacional: @oddlumeai, 15 M vistas, 11.300 seguidores, 10 s, aproximadamente 1.327 veces sus seguidores, animación humorística de un hámster. Posible inspiración de formato, no tendencia tecnológica española confirmada ni prueba de uso de IA. https://www.instagram.com/oddlumeai/
+Se excluye la recopilación mensual fechada el 20/12. Cero emergentes tecnológicos plenamente verificados.
 
 ## Cinco ideas editoriales (no emergentes verificadas)
-1. Qué funciones de iOS 27.3 llegan realmente a España.
-2. Actualizaciones de seguridad frente a novedades visuales.
-3. Nombres alternativos para auriculares: reto de humor.
-4. Comparativa de estabilización nocturna.
-5. Cómo comprobar batería, garantía y precio de un reacondicionado.
+1. Detectar falsos compradores en Wallapop.
+2. Adivinar móviles por sonidos de notificación.
+3. iPhone 5s frente a un móvil actual: nostalgia.
+4. Explicar cómo funciona un enchufe mediante animación, sin manipular electricidad.
+5. Comparar nombres originales para auriculares.
 
 ## Tres guiones
-1. iOS (30 s): «¿Has actualizado tu iPhone? iOS 27.3 trae cambios de seguridad y novedades, pero no todas las funciones de Siri AI están disponibles en España. Entra en Ajustes, General y Actualización de software para comprobar tu versión». Visual: grabación propia de ajustes.
-2. AirPods (20 s): «Si no se llamaran AirPods, ¿qué nombre les pondrías? He preparado tres opciones. Vota tu favorita y deja la tuya en comentarios». Visual: auriculares propios y textos originales.
-3. Reacondicionados (30 s): «Antes de regalar un móvil reacondicionado, comprueba tres cosas: estado de batería, garantía y precio frente al mismo modelo nuevo. No te quedes solo con el porcentaje de descuento». Visual: comparación real de fichas comerciales.
+1. Wallapop (30 s): «¿Vendes algo en Wallapop? Si un comprador te manda un enlace para cobrar y te pide los datos de tu tarjeta, desconfía. Mantén el pago dentro de la aplicación. Si ya has facilitado datos bancarios, llama a tu banco». Visual: simulación ficticia sin enlaces reales.
+2. Nostalgia (30 s): «¿Te acuerdas del iPhone 5s? Vamos a comparar su tamaño, cámara y diseño con un móvil actual. ¿Qué característica de los móviles antiguos recuperarías?». Visual: dispositivos propios o material autorizado.
+3. Sonidos (20 s): «¿Reconoces estos tres móviles solo por su sonido? Escucha cada aviso y apunta tu respuesta. Al final te enseño cuál era cada uno. ¿Cuántos has acertado?». Visual: grabaciones propias.
 
 ## Balance
-Dos publicaciones periodísticas recientes sobre un mismo lanzamiento anterior, una pieza patrocinada separada, cuatro referencias virales secundarias de cinco, cero emergentes verificadas de cinco, tres guiones. Prioridad: explicar las restricciones de Siri AI en España. No se inventan datos.
+Una noticia periodística reciente comprobada, una pista pendiente de confirmar, cinco referencias virales secundarias, cero emergentes tecnológicos verificados, tres guiones. Prioridad: Wallapop y nostalgia tecnológica. No se inventan métricas.
