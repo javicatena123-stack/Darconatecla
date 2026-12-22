@@ -1,40 +1,41 @@
-# Radar tecnológico — 21 de diciembre de 2026
+# Radar tecnológico — 22 de diciembre de 2026
 
-Ventana editorial: 20/12 07:00–21/12 07:00 CET. Informe parcial.
+Informe parcial. Ventana editorial: 21/12 07:00–22/12 07:00 CET.
 
 ## Actualidad
-- Xataka, 20/12 14:01 (hora del índice, zona no explícita): prueba de Muse en WhatsApp para generar felicitaciones con imagen y vídeo. El autor estima 16 vídeos o 200 imágenes semanales con su cuenta gratuita; no es una cuota universal confirmada. https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras
-- Xataka, 20/12 11:01: análisis sobre cómo la IA reduce la barrera de aprendizaje de Photoshop; no es un lanzamiento. https://www.xataka.com/tag/inteligencia-artificial
-- Xataka, 20/12: artículo sobre préstamos fraudulentos a nombre de terceros y recomendaciones de la AEPD. Hora y artículo individual no recuperados; pendiente de verificar ventana. https://www.xataka.com/archivos/2026/12
+- Tecnología Today, 21/12 10:15: cierre de Samsung News; el aviso británico fija el 21 de diciembre. Google Discover puede sustituir la página de noticias en equipos compatibles. No se confirma el alcance español ni se ha consultado directamente el aviso oficial. https://tecnologiatoday.com/software/samsung-news-cierre-aplicacion-noticias-galaxy-7256/
+- NeoTeo, 22/12: informa de que la aplicación móvil de Google Antigravity excluye España. Hora y confirmación primaria pendientes; no se contabiliza dentro de la ventana estricta. https://www.neoteo.com/es/google-excluye-a-espana-de-la-app-movil-antigravity
+- La alerta antifraude de WhatsApp descrita por Qué! el 21/12 a las 07:11 corresponde a un despliegue iniciado el 8/12, sin fecha española confirmada. https://www.que.es/page/3/?m=0
 
-## Cinco referencias virales
-Fuente secundaria: https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech (captura indexada 20/12).
-| Autor / tema | Vistas | Promedio diario | Likes | Duración | Enlace |
+## Cinco referencias virales secundarias
+Fuente: https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech
+| Autor / tema | Vistas | Likes | Promedio diario | Duración | Captura |
 |---|---:|---:|---:|---:|---|
-| Marvin Blend 2 / Samsung vs iPhone | 20,4 M | 5,3 M | 181.200 | 30 s | https://www.youtube.com/shorts/KejTmSxnX3k |
-| Gizmo Rush Shorts / estabilidad cámara | 3,2 M | 1,6 M | 8.900 | 20 s | pendiente |
-| DKHD / ajuste Gmail | 2,9 M | 1,5 M | 86.000 | 49 s | pendiente |
-| 3DArt / sonidos de móviles | 12,9 M | 1 M | 50.200 | 18 s | https://www.youtube.com/shorts/eX9trFdTIao |
-| XEETECHCARE / móvil del año | 2,8 M | 1 M | 22.900 | 24 s | pendiente |
+| Marvin Blend 2 / Samsung vs iPhone | 21,1 M | 184.600 | 4,5 M | 30 s | 21/12 |
+| Dominus / comparación visual de teléfonos | 26,4 M | 101.400 | 4,2 M | 16 s | 21/12 |
+| CarterPCs / reconstrucción de papel con IA | 8,6 M | 136.800 | 3,9 M | 21 s | 18/12 |
+| nux GADGETS / reto código Morse | 22,2 M | 327.500 | 901.000 | 11 s | 18/12 |
+| Pygmallionaire / personalización teclado | 14,3 M | 60.700 | 850.500 | 11 s | 18/12 |
 
-Selección editorial, no top estricto. Vistas globales; promedio desde publicación, no incremento de 24 h. La apertura del agregador devolvió captura del 18/12; los enlaces recuperados de esa captura se asociaron por autor y título. No se verificaron métricas nativas. Excluidos vídeos de dispositivos futuros no confirmados. Gmail crece de 1,9 a 2,9 M (+52,6%) frente al informe anterior; Samsung vs iPhone de 18,6 a 20,4 M (+9,7%). Intervalos no exactos.
+Enlace individual recuperado en informe previo para Marvin: https://www.youtube.com/shorts/KejTmSxnX3k ; resto pendiente. Las tres últimas referencias son de una captura anterior, no novedades. Vistas globales, promedio desde publicación, no incremento de 24 h. Marvin sube de 20,4 a 21,1 M (+3,4%) respecto al radar anterior. Excluido vídeo sobre S27 no confirmado; Dominus se considera entretenimiento, no prueba de producto.
 
-## TikTok y Reels
-TikTok mensual actualizado 21/12: https://ignix.social/es/trends/tiktok/2026-12. @aitrendz.xyz, vídeo IA continuo de 30 s, 27,6 M vistas, 113.000 seguidores, 244x; referencia ya conocida, no nueva. https://www.tiktok.com/@aitrendz.xyz
-Reels mensual 20/12: https://ignix.social/es/trends/2026-12. @theaicreatorcommunity, vídeo sobre producción con IA, 103,3 M vistas, 219.600 seguidores, 2:46, 470,5x según proveedor. Contenido promocional, no emergente confirmado. https://www.instagram.com/theaicreatorcommunity/
-Sin enlaces individuales ni audiencia española confirmada. #cineencasa +750% semanal según https://ignix.social/es/trends/hashtags (20/12), señal ya conocida.
+## Reels y TikTok: cinco pistas emergentes internacionales
+Fuente secundaria semanal 21/12: https://ignix.social/es/trends
+| Cuenta / plataforma / tema | Vistas | Seguidores | Duración |
+|---|---:|---:|---:|
+| @aadit.yaai / Instagram / herramientas para explorar GitHub | 4 M | 12.600 | 29 s |
+| @designeryodi / Instagram / animación creativa con código | 785.600 | 25.700 | 28 s |
+| @distilled_ai / Instagram / seguridad personal | 2,4 M | 79.300 | 177 s |
+| @thedecodedmindset / TikTok / debate sobre IA | 4,5 M | 20.500 | 118 s |
+| @webloved / TikTok / diseño web con Claude | 3,3 M | 132.900 | 37 s |
 
-## Cinco ideas emergentes (hipótesis, no tendencias verificadas)
-1. Probar cuánto consume una felicitación de vídeo con Muse.
-2. Qué hacer si alguien pide un préstamo a tu nombre: verificar guía AEPD antes de grabar.
-3. Estabilización de cámara caminando frente a corriendo.
-4. Edición manual frente a IA con la misma foto.
-5. Revisar permisos de Google sin desactivar funciones a ciegas.
+Perfiles: https://www.instagram.com/aadit.yaai/ ; https://www.instagram.com/designeryodi/ ; https://www.instagram.com/distilled_ai/ ; https://www.tiktok.com/@thedecodedmindset ; https://www.tiktok.com/@webloved
+Nuevas entradas según agregador, no necesariamente publicaciones del día. TikTok corresponde a EE. UU.; audiencia española no confirmada. Posible promoción comercial en diseño web. No se verificaron enlaces individuales ni métricas nativas. Adaptaciones: mapa visual de proyectos, animación navideña con código, seguridad familiar, prueba de razonamiento IA, diseño web antes/después. No son cinco emergentes españoles confirmados.
 
 ## Tres guiones
-1. Muse (30 s): «¿Cuántas felicitaciones puedes crear gratis con WhatsApp? Voy a generar una imagen y un vídeo y comprobar cuánto consume cada uno en mi cuenta. Los límites pueden variar». Visual: pantalla y contador real.
-2. Cámara (25 s): «¿Qué móvil estabiliza mejor cuando corres? Misma ruta, resolución y luz. Mira las dos grabaciones sin saber cuál es cuál. ¿Con cuál te quedas?». Visual: pantalla dividida.
-3. Edición IA (30 s): «¿Es más rápido editar una foto a mano o pedirle a una IA que lo haga? Misma foto propia, mismo objetivo. Cronometro ambos procesos y comparo los errores». Visual: antes/después y cronómetro.
+1. Seguridad familiar (30 s): «Si recibes una llamada urgente de alguien que parece un familiar, cuelga y llama a su número habitual. Acordad una palabra de seguridad y nunca enviéis dinero solo por una llamada». Visual: simulación.
+2. Animación navideña (25 s): «¿Puede una IA crear una postal animada con código? Le voy a pedir una escena sencilla, abriré el resultado y comprobaré qué funciona sin retocarlo». Visual: pantalla y resultado.
+3. Reto Morse (20 s): «¿Puedes descifrar este mensaje? Te doy cinco segundos. Cada punto y raya representa parte de una letra. Al final te enseño la respuesta». Visual: mensaje propio y solución.
 
 ## Carencias
-Dos publicaciones recientes de prensa (una prueba y un análisis), una pista pendiente de hora, cero confirmaciones primarias de novedades; cinco referencias virales secundarias, dos enlaces individuales recuperados, cero métricas nativas, cero emergentes plenamente verificados. Faltan comentarios, compartidos, seguidores de Shorts, geografía de audiencia y crecimiento exacto. Prioridad: prueba de Muse por Navidad y comparación de estabilización. No se inventan métricas.
+Una noticia periodística fechada dentro de la ventana; otra sin hora y una noticia de contexto. Cero confirmaciones primarias. Cinco referencias virales secundarias, tres antiguas; cinco pistas internacionales, cero emergentes españoles confirmados. Faltan enlaces individuales nuevos, métricas nativas, comentarios, compartidos y crecimiento exacto. Prioridad editorial: seguridad familiar y animación navideña. No se inventan métricas.
