@@ -1,31 +1,43 @@
-# Radar tecnológico — 23 de diciembre de 2026
+# Radar tecnológico — 24 de diciembre de 2026
+Informe parcial. Ventana editorial: 23/12 07:00–24/12 07:00 CET.
 
-Informe parcial. Ventana editorial: 22/12 07:00–23/12 07:00 CET.
+## Noticias
+- 23/12 09:02: usuarios de Chromecast con Google TV HD y 4K reportan reinicios de preferencias de volumen tras una actualización. Google no ha confirmado causa ni solución. https://www.adslzone.net/noticias/tecnologia/chromecast-google-tv-problemas-volumen-actualizacion/
+- 23/12 11:55: ADSLZone informa de permisos de Vodafone para cobertura móvil satelital en España; no equivale a servicio comercial disponible. https://www.adslzone.net/noticias/operadores/vodafone-permisos-cobertura-movil-satelite-espana-ast-spacemobile/
+- 23/12 08:30: guía de eSIM para móviles nuevos; no es lanzamiento. https://www.adslzone.net/noticias/operadores/nuevo-movil-tiene-esim-modelos-utilizan-como-activarla/
+- 23/12, hora no recuperada: EFE entrevista al director de INCIBE, que aconseja revisar cargos, evitar enlaces sospechosos y verificar avisos mediante el 017. Seguimiento, no nuevos ataques confirmados. https://efe.com/economia/2026-12-23/incibe-vincula-oleada-ciberataques-consumo-final-ano-aconseja-vigilancia/
 
-## Actualidad
-- 23/12 05:35: Territorio Fintech recoge el informe ONTSI Compras online en España 2026: cuatro de cada diez compradores digitales usan IA para orientar compras; encuesta de 3.000 internautas. Fuente primaria no recuperada. https://territoriofintech.com/inteligencia-artificial/40-por-ciento-compradores-online-espana-utiliza-inteligencia-artificial-comprar/
-- 22/12 12:01: MovilZona recoge testimonios de reproducción inesperada de música en One UI 9; alcance y causa no confirmados. 22/12 11:03: el mismo medio informa de ampliación prevista de compatibilidad de YouTube en Android Auto en 2027, para vehículos aparcados. https://www.movilzona.es/?p=704656
-- 22/12: Newtral recoge más de 8.800 avisos de brechas a la AEPD en 2026; no equivalen a ataques independientes. Hora exacta pendiente. https://www.newtral.es/ciberataques-ola-ia-estafas/20261222/
-- Fuente oficial adicional, fecha 22/12 sin hora: AEMPS informa de problemas de seguridad y señal en determinadas versiones de FreeStyle Libre 3 y Libre; recomienda actualizar según sus instrucciones. https://www.aemps.gob.es/informa-/
+## Cinco referencias virales
+Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech (24/12, hora no disponible; métricas globales, promedio diario desde publicación, no incremento de 24 h).
+| Canal | Tema | Vistas | Likes | Duración | Vistas/día |
+|---|---|---:|---:|---:|---:|
+| Vivek Chauhan | Graves de mini altavoces JBL | 7 M | ND | 14 s | 7 M |
+| Keenan Bank | Compra PS5 Pro y GTA6 | 6,9 M | 308.800 | 50 s | 5,7 M |
+| CarterPCs | Restricciones de escritura en Apple | 2,9 M | 62.700 | 27 s | 2,9 M |
+| mryeester | Raspberry Pi como PC gaming | 1,2 M | 63.100 | 106 s | 1,2 M |
+| Tiene Explicación | Reinicio mando PS5 | 9,9 M | 170.900 | 35 s | 1 M |
 
-## Virales: referencias secundarias
-Veedio, captura del 22/12: 24 Shorts, mediana 1,2 M vistas/día, una entrada nueva según edición inglesa. Las ediciones difieren; se excluyen vídeos sobre futuros Galaxy S27 sin confirmar. https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
-1. SunsetCroc: rotura de pantallas iPhone Duo, 4,8 M vistas, 50.500 likes, 735.000 vistas/día, 37 s. Referencia visual, no prueba de producto confirmado.
-2. Instagram @thesavedmap: trucos de Instagram, 21,7 M vistas, 12.800 seguidores, 44 s. https://www.instagram.com/thesavedmap/
-3. Instagram @ridehausco: accesorio parasol de coche, 13,5 M vistas, 16.200 seguidores, 25 s. Posible promoción. https://www.instagram.com/ridehausco/
-4. Instagram @stellina_bridalstory: cortometraje navideño con IA, 58,2 M vistas, 107.900 seguidores, 31 s. Promocional. https://www.instagram.com/stellina_bridalstory/
-5. Instagram @unacartagenerapilosa: instrucciones de IA para planificar contenido, 777.500 vistas, 23.900 seguidores, 60 s. No garantiza crecimiento. https://www.instagram.com/unacartagenerapilosa/
-Fuentes: https://ignix.social/trends y https://ignix.social/es/trends/instagram (23/12). Métricas no nativas; audiencia española no confirmada.
+No se han recuperado enlaces individuales ni verificado las afirmaciones de los vídeos. No asumir disponibilidad de juegos ni reproducir pruebas sin comprobarlas. Excluidos supuestos móviles futuros. Mediana del ranking: 1,7 M/día, 24 vídeos, 3 nuevas entradas.
 
-## Emergentes
-Pistas nuevas según Ignix: thesavedmap (1.695x vistas/seguidores), ridehausco (833x), unacartagenerapilosa (32,5x), ceomind.clips (334.400 vistas, 64.400 seguidores, 7:12, 5,2x, debate sobre agentes IA; https://www.tiktok.com/@ceomind.clips, plataforma pendiente de confirmar), dugli8386 (15,2 M vistas, 609.700 seguidores, 41 s, 24,9x; temática IA sin comprobar, plataforma pendiente). Las tres primeras se solapan con virales; no son cinco emergentes independientes ni verificados. https://ignix.social/es/trends
-TikTok España: GetTKTrends registra 218 vídeos, #booktok en 14 con 450.000 vistas agregadas; sin señal tecnológica individual suficiente. https://www.gettktrends.com/tiktok-trends/es
-Ignix usa vídeos estadounidenses para TikTok España; hashtags españoles. https://ignix.social/es/trends/tiktok
+## Instagram y TikTok: pistas emergentes
+https://ignix.social/es/trends (lectura del 23/12; índice del 24/12 discrepante).
+- Instagram @dreamina_elle: recreación de vídeo con IA, 32,3 M vistas, 45.400 seguidores, 23 s, ratio publicado 711,7x; promocional. https://www.instagram.com/dreamina_elle/
+- Instagram @pollo.ai_br: animación de vacaciones, 39,4 M vistas, 72.600 seguidores, 15 s, 542,8x; promocional, portugués. https://www.instagram.com/pollo.ai_br/
+- Instagram @smart42901: accesorios de grabación, 46,1 M vistas, 36.500 seguidores, 13 s; anuncio explícito. https://www.instagram.com/smart42901/
+TikTok España: https://ignix.social/es/trends/hashtags (24/12): #doomsday 124,6 M vistas semanales; no señal tecnológica específica. Sin vídeos tecnológicos individuales verificados.
+Emergentes orgánicos españoles confirmados: 0/5. No confundir ratios elevados con crecimiento reciente.
+
+## Cinco ideas editoriales (no tendencias verificadas)
+1. Comprobar eSIM antes de estrenar móvil.
+2. Comparar graves de altavoces compactos sin alterar el audio.
+3. Explicar cobertura móvil satelital frente a disponibilidad comercial.
+4. Revisar el volumen del Chromecast tras reinicio.
+5. Detectar mensajes fraudulentos de Navidad.
 
 ## Tres guiones
-1. ¿Dejarías que una IA eligiera tu regalo? Pide tres opciones con presupuesto fijo, compara precios reales, garantía y disponibilidad. ¿Coincide con lo que comprarías? Visual: pantalla dividida, 30 s.
-2. Tres ajustes de Instagram: revisa privacidad, permisos y seguridad de inicio de sesión. Te enseño dónde están en mi versión. Visual: grabación propia, 30 s.
-3. ¿Tu Samsung reproduce música sin que sepas por qué? Revisa el reproductor, aplicaciones recientes y actualizaciones. Si persiste, contacta con soporte. Hay testimonios, pero no una causa confirmada. Visual: demostración sin simular fallo, 25 s.
+1. ¿Te regalan un móvil esta noche? Antes de cambiar la SIM, comprueba si admite eSIM en ajustes y si tu operador permite activarla. No borres el perfil antiguo hasta comprobar que la nueva línea funciona. Visual: ajustes sin mostrar identificadores.
+2. ¿Un altavoz pequeño puede tener buenos graves? Voy a comparar dos modelos a la misma distancia y volumen equivalente, sin ecualizar la grabación. ¿Cuál prefieres? Visual: prueba propia y revelación.
+3. ¿Te llega un SMS de un paquete o del banco esta Navidad? No abras el enlace. Entra directamente en la aplicación oficial y revisa tus cargos. Si dudas, consulta con INCIBE en el 017. Visual: mensaje simulado sin enlaces activos.
 
 ## Carencias
-Sin enlaces individuales de vídeos, métricas nativas, comentarios, compartidos, crecimiento exacto 24 h ni geografía de audiencia. No hay cinco emergentes independientes confirmados. No se repiten métricas anteriores como nuevas. Prioridad editorial: IA para elegir regalos y trucos de Instagram.
+Tres publicaciones con hora dentro de ventana (una guía), una entrevista fechada sin hora. Sin confirmaciones primarias directas de lanzamientos. Cinco referencias virales secundarias, cero emergentes orgánicos españoles confirmados, cero métricas nativas verificadas. Faltan enlaces individuales, comentarios, compartidos, audiencia geográfica y mediciones exactas de 24 h. Prioridad editorial: eSIM por Nochebuena y prueba de altavoces por nueva señal viral.
