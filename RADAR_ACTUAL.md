@@ -1,43 +1,42 @@
-# Radar tecnológico — 24 de diciembre de 2026
-Informe parcial. Ventana editorial: 23/12 07:00–24/12 07:00 CET.
+# Radar tecnológico — 25 de diciembre de 2026
+Informe parcial. Ventana editorial: 24/12 07:00–25/12 07:00 CET.
 
 ## Noticias
-- 23/12 09:02: usuarios de Chromecast con Google TV HD y 4K reportan reinicios de preferencias de volumen tras una actualización. Google no ha confirmado causa ni solución. https://www.adslzone.net/noticias/tecnologia/chromecast-google-tv-problemas-volumen-actualizacion/
-- 23/12 11:55: ADSLZone informa de permisos de Vodafone para cobertura móvil satelital en España; no equivale a servicio comercial disponible. https://www.adslzone.net/noticias/operadores/vodafone-permisos-cobertura-movil-satelite-espana-ast-spacemobile/
-- 23/12 08:30: guía de eSIM para móviles nuevos; no es lanzamiento. https://www.adslzone.net/noticias/operadores/nuevo-movil-tiene-esim-modelos-utilizan-como-activarla/
-- 23/12, hora no recuperada: EFE entrevista al director de INCIBE, que aconseja revisar cargos, evitar enlaces sospechosos y verificar avisos mediante el 017. Seguimiento, no nuevos ataques confirmados. https://efe.com/economia/2026-12-23/incibe-vincula-oleada-ciberataques-consumo-final-ano-aconseja-vigilancia/
+- Endesa: Europa Press (24/12 12:33, https://www.norbolsa.es/NASApp/norline/SesionServlet?PNBFMT=h5m2&PNBIDC=es&PNBIDI=es&PNBINS=9573&PNBMEN=2.2&PNBOPe=ONOULT00 ) y El País informan de una brecha en un proveedor de firma digital, conocida el 9/12. Datos personales expuestos, no bancarios según la compañía. https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html
+- Países Bajos: Europa Press (24/12 16:21) informa de una orden judicial para detener la venta de gafas inteligentes Meta en ese país; no implica prohibición española. https://www.bolsamania.com/noticias/empresas/2026-12-24
+- SINC (24/12 08:00): investigación sobre malware basado en IA que afecta a dispositivos conectados, pendiente de revisión por pares; no acredita ataques reales generalizados. https://www.agenciasinc.es/articulos-del-dia/24-12-26
+- Contexto: plazo europeo de cartera digital el 24/12; no se ha confirmado lanzamiento español. Fuente del 21/12, fuera de ventana: https://cadenaser.com/galicia/2026/12/21/la-ue-lo-confirma-espana-debe-ofrecer-la-cartera-digital-con-dni-y-carne-antes-del-24-de-diciembre-radio-vigo/
 
 ## Cinco referencias virales
-Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech (24/12, hora no disponible; métricas globales, promedio diario desde publicación, no incremento de 24 h).
-| Canal | Tema | Vistas | Likes | Duración | Vistas/día |
+Fuente secundaria del 25/12: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
+| Canal | Tema | Vistas | Likes | Duración | Promedio diario |
 |---|---|---:|---:|---:|---:|
-| Vivek Chauhan | Graves de mini altavoces JBL | 7 M | ND | 14 s | 7 M |
-| Keenan Bank | Compra PS5 Pro y GTA6 | 6,9 M | 308.800 | 50 s | 5,7 M |
-| CarterPCs | Restricciones de escritura en Apple | 2,9 M | 62.700 | 27 s | 2,9 M |
-| mryeester | Raspberry Pi como PC gaming | 1,2 M | 63.100 | 106 s | 1,2 M |
-| Tiene Explicación | Reinicio mando PS5 | 9,9 M | 170.900 | 35 s | 1 M |
+| Vivek Chauhan | Graves de mini altavoces JBL | 11,3 M | 39.800 | 14 s | 7,4 M |
+| CarterPCs | Restricciones de escritura Apple | 5,3 M | 100.400 | 27 s | 4,3 M |
+| Danny | Buscar coche Google Maps | 3,1 M | 30.200 | 49 s | 2,6 M |
+| mryeester | Raspberry Pi como PC gaming | 2,6 M | 107.100 | 106 s | 2 M |
+| Tiene Explicación | Limpieza PS5 | 1,5 M | 19.900 | 40 s | 1,2 M |
+24 vídeos, mediana 1,9 M/día, dos nuevas entradas. Vistas globales, promedio desde publicación, no incremento exacto de 24 h. Frente al radar anterior, JBL pasa de 7 a 11,3 M (+61,4% entre capturas). No se han recuperado enlaces individuales ni confirmado afirmaciones de los vídeos.
 
-No se han recuperado enlaces individuales ni verificado las afirmaciones de los vídeos. No asumir disponibilidad de juegos ni reproducir pruebas sin comprobarlas. Excluidos supuestos móviles futuros. Mediana del ranking: 1,7 M/día, 24 vídeos, 3 nuevas entradas.
-
-## Instagram y TikTok: pistas emergentes
-https://ignix.social/es/trends (lectura del 23/12; índice del 24/12 discrepante).
-- Instagram @dreamina_elle: recreación de vídeo con IA, 32,3 M vistas, 45.400 seguidores, 23 s, ratio publicado 711,7x; promocional. https://www.instagram.com/dreamina_elle/
-- Instagram @pollo.ai_br: animación de vacaciones, 39,4 M vistas, 72.600 seguidores, 15 s, 542,8x; promocional, portugués. https://www.instagram.com/pollo.ai_br/
-- Instagram @smart42901: accesorios de grabación, 46,1 M vistas, 36.500 seguidores, 13 s; anuncio explícito. https://www.instagram.com/smart42901/
-TikTok España: https://ignix.social/es/trends/hashtags (24/12): #doomsday 124,6 M vistas semanales; no señal tecnológica específica. Sin vídeos tecnológicos individuales verificados.
-Emergentes orgánicos españoles confirmados: 0/5. No confundir ratios elevados con crecimiento reciente.
+## Emergentes y redes
+Fuente: https://ignix.social/es/trends (25/12).
+- Instagram @rynbuilds: alternativas a suscripciones IA, 396.800 vistas, 16.200 seguidores, 15 s, 24,5x. https://www.instagram.com/rynbuilds/
+- Instagram @maxaieveryday: eficiencia de agentes IA, 302.100 vistas, 17.500 seguidores, 48 s, 17,3x; afirmaciones comerciales no comprobadas. https://www.instagram.com/maxaieveryday/
+- TikTok @dailyrecommendz: gadgets Amazon, 115,8 M vistas, 9.500 seguidores, duración ND; referencia estadounidense y potencialmente comercial. https://www.tiktok.com/@dailyrecommendz
+TikTok España: #techtok 12,2 M y #privacidad 9 M vistas semanales según Ignix. https://gettktrends.com/tiktok-trends/es: #christmas aparece en 21 de 227 vídeos de la muestra, 8 M vistas; #family +235% semanal. No son métricas de 24 h.
+Tres pistas, cero emergentes orgánicos españoles confirmados. No se rellenan las dos plazas restantes.
 
 ## Cinco ideas editoriales (no tendencias verificadas)
-1. Comprobar eSIM antes de estrenar móvil.
-2. Comparar graves de altavoces compactos sin alterar el audio.
-3. Explicar cobertura móvil satelital frente a disponibilidad comercial.
-4. Revisar el volumen del Chromecast tras reinicio.
-5. Detectar mensajes fraudulentos de Navidad.
+1. Detectar mensajes falsos de compañías eléctricas.
+2. Comparar graves de altavoces compactos.
+3. Limpiar PS5 siguiendo instrucciones oficiales.
+4. Comprobar qué puede hacer una Raspberry Pi frente a un PC.
+5. Revisar privacidad de gafas inteligentes.
 
 ## Tres guiones
-1. ¿Te regalan un móvil esta noche? Antes de cambiar la SIM, comprueba si admite eSIM en ajustes y si tu operador permite activarla. No borres el perfil antiguo hasta comprobar que la nueva línea funciona. Visual: ajustes sin mostrar identificadores.
-2. ¿Un altavoz pequeño puede tener buenos graves? Voy a comparar dos modelos a la misma distancia y volumen equivalente, sin ecualizar la grabación. ¿Cuál prefieres? Visual: prueba propia y revelación.
-3. ¿Te llega un SMS de un paquete o del banco esta Navidad? No abras el enlace. Entra directamente en la aplicación oficial y revisa tus cargos. Si dudas, consulta con INCIBE en el 017. Visual: mensaje simulado sin enlaces activos.
+1. ¿Eres cliente de Endesa? Se ha informado de una brecha en un proveedor. Según la compañía no afecta a datos bancarios. Si recibes un mensaje pidiendo códigos o pagos, entra directamente en la web oficial. Visual: mensaje simulado sin enlaces.
+2. ¿Te han regalado un altavoz pequeño? Voy a comparar dos modelos a igual distancia y volumen equivalente, sin alterar el audio. ¿Cuál prefieres? Visual: prueba propia.
+3. ¿Tu PS5 acumula polvo? Antes de abrirla, apágala, desconéctala y consulta las instrucciones de Sony para tu modelo. Te enseño el mantenimiento permitido. Visual: demostración siguiendo manual.
 
 ## Carencias
-Tres publicaciones con hora dentro de ventana (una guía), una entrevista fechada sin hora. Sin confirmaciones primarias directas de lanzamientos. Cinco referencias virales secundarias, cero emergentes orgánicos españoles confirmados, cero métricas nativas verificadas. Faltan enlaces individuales, comentarios, compartidos, audiencia geográfica y mediciones exactas de 24 h. Prioridad editorial: eSIM por Nochebuena y prueba de altavoces por nueva señal viral.
+Tres noticias fechadas dentro de ventana, sin fuentes primarias directas recuperadas. Cinco referencias virales secundarias, tres pistas emergentes internacionales, cero emergentes españoles confirmados y cero métricas nativas verificadas. Faltan enlaces individuales, comentarios, compartidos, seguidores de Shorts, audiencia geográfica y horas exactas de captura. Prioridad: seguridad Endesa y altavoces. No se ha comprobado el contenido audiovisual directamente.
