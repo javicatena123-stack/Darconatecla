@@ -1,39 +1,40 @@
-# Radar tecnológico — 27 de diciembre de 2026
-Informe parcial. Ventana editorial 26/12 07:00–27/12 07:00 CET; consulta posterior a las 07:00.
+# Radar tecnológico — 28 de diciembre de 2026
+Informe parcial. Ventana objetivo: 27 dic. 07:49–28 dic. 07:49 CET. No confundir bromas de los Santos Inocentes con anuncios oficiales.
 
 ## Actualidad
-- Digi: ADSLZone (26/12 19:57) informa de un coste de 60 € por instalación del router WiFi 7 y una excepción para evitarlo. Condiciones concretas pendientes de comprobar con el operador. https://www.adslzone.net/noticias/operadores/digi-router-wifi7-instalacion-tecnico-gratis/
-- Privacidad: Qué! (27/12 06:13) publica recomendaciones tras las recientes filtraciones en España. Es seguimiento, no una nueva brecha confirmada. https://www.que.es/2026/12/27/proteger-datos-personales-hackeos/
-- Fraude digital: Moncloa (27/12 05:25) atribuye al balance de criminalidad del tercer trimestre un 87,5% de ciberdelitos correspondiente a estafas informáticas. Documento primario pendiente. https://www.moncloa.com/2026/12/27/delitos-espana-2026-hurtos-ciberestafas-3492483/
-- Contexto adicional: entrevista a Kate Crawford sobre riesgos y costes de IA, El País, 27/12, hora no comprobada. https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html
+- Android: MovilZona publica una guía para acelerar móviles Google, Samsung y Xiaomi (27 dic., 17:01). Tutorial, no lanzamiento. https://www.movilzona.es/
+- Soberanía digital: Servimedia informa de que el 86% de los españoles demanda más tecnología europea (27 dic., 14:22). Encuesta original y metodología no recuperadas. https://www.servimedia.es/node/221
+- Videojuegos: EFE recoge una selección de títulos previstos para 2027, incluyendo God of War, Final Fantasy y Kingdom Hearts (27 dic., 11:28). No equivale a fechas oficiales de lanzamiento. https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/
+- Contexto fuera de ventana: boletín oficial de consumo de diciembre sobre simplificación de denuncias en Facebook e Instagram; compromiso de Meta, no despliegue confirmado. https://portal-cec.consumo.gob.es/sites/default/files/boletines/pdfs/BOLETIN_NOTICIAS_52_DICIEMBRE_2026.pdf#page=4
 
 ## Cinco referencias virales
-Fuente secundaria actualizada 27/12: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech
-| Canal | Tema | Vistas | Likes | Duración | Promedio diario |
-|---|---|---:|---:|---:|---:|
-| CarterPCs | Errores con un PC nuevo | 6,4 M | 178.700 | 30 s | 6,4 M |
-| Keenan Bank | Compra PS5 Pro y GTA6 | 18,2 M | 828.600 | 50 s | 4,5 M |
-| Vivek Chauhan | Graves mini altavoces JBL | 13,2 M | 46.200 | 14 s | 3,7 M |
-| Speed McQueen | Apagar PlayStation | 7,5 M | 63.200 | 17 s | 3,3 M |
-| JBL Wave | Demostración altavoz JBL GO4 | 13,5 M | 64.600 | 27 s | 2,9 M |
-24 vídeos, mediana 1,6 M/día, ninguna entrada nueva respecto a la captura previa del proveedor; 19 también en lista estadounidense. Vistas globales, promedio desde publicación, no incremento de 24 h. Excluidas afirmaciones no verificadas sobre modelos futuros. No se ha comprobado el contenido audiovisual. Frente al radar del 26/12: PS5 compra +12,3%, JBL mini +10%, apagado PlayStation +70,5%; intervalos no exactos.
+Fuente secundaria: https://www.veedio.co/trending/youtube-shorts/country/spain/science-and-tech (28 dic.). Vistas globales; media diaria desde publicación, no incremento de 24 h. Enlaces individuales no recuperados.
+| Canal y tema | Vistas | Media/día | Likes | Duración |
+|---|---:|---:|---:|---:|
+| Keenan Bank — compra PS5 Pro y GTA 6 | 20,3 M | 4 M | 926.700 | 50 s |
+| CarterPCs — errores con PC nuevo | 8,1 M | 4 M | 211.900 | 30 s |
+| Vivek Chauhan — graves mini altavoces | 13,9 M | 3 M | 48.700 | 14 s |
+| Speed McQueen — apagar PlayStation | 9,4 M | 2,8 M | 79.200 | 17 s |
+| i11ushenka — dos tipos de usuarios de portátil | 2,8 M | 2,8 M | 218.300 | 73 s |
 
-## Cinco pistas emergentes internacionales
-Fuente secundaria Volume, medición 26/12, 231 publicaciones de 112 cuentas (127 TikTok, 104 Instagram), seleccionadas por rendimiento superior al habitual: https://tryvolume.app/working/tech-and-ai
-| Cuenta | Plataforma | Tema | Seguidores | Multiplicador de vistas habituales |
-|---|---|---|---:|---:|
-| @custom_adventurist | Instagram | Protección del iPhone ante robo | 290.000 | 49x |
-| @quicktutorials_official | TikTok | Mover varias aplicaciones a la vez | 23.000 | 37x |
-| @maverickgpt | TikTok | IA y optimización WiFi | 637.000 | 34x |
-| @khayam.mobile.tip | TikTok | Personalización iPhone | 174.000 | 60x |
-| @sam_hlab | No confirmada | Gancho dirigido a grupo en riesgo | 27.000 | 23x |
-No son multiplicadores vistas/seguidores ni crecimiento diario. Afirmaciones de seguridad y mejora WiFi no comprobadas; no reproducirlas como hechos. No hay vistas absolutas ni enlaces individuales recuperados. No se acredita audiencia española ni condición emergente orgánica. Mostrar resultado al inicio: 7 cuentas, 15x habitual típico; advertencia a grupo concreto: 6 cuentas, 10x; animación personalizada: 4 cuentas, 21x. Muestra sesgada hacia éxitos, no garantía de resultados.
-TikTok España: https://ignix.social/trends/hashtags/es (24/12), #doomsday 124,6 M, no pertinente. Recopilación semanal actualizada 27/12: https://ignix.social/es/trends ; no se han confirmado nuevos vídeos tecnológicos españoles.
+24 vídeos, mediana 1,4 M/día, una nueva entrada según proveedor. Frente al radar anterior: PC +26,6%; PlayStation apagado +25,3%; mini altavoces +5,3%. Capturas no equidistantes. El vídeo GTA no acredita disponibilidad comercial.
+
+## Cinco pistas emergentes internacionales (Reels)
+Fuente https://ignix.social/trends (28 dic.). Vistas acumuladas, seguidores y duración; enlaces de perfil, no de vídeo. No se acredita audiencia española ni crecimiento exacto.
+| Tema y perfil | Vistas | Seguidores | Duración |
+|---|---:|---:|---:|
+| [Realismo en juegos con IA](https://www.instagram.com/ali.builds.things/) | 9,8 M | 32.900 | 47 s |
+| [Animaciones de interfaces con IA](https://www.instagram.com/theecommguy/) | 5,3 M | 38.600 | 48 s |
+| [Recuperación de Instagram](https://www.instagram.com/shan.aicreator/) | 1,3 M | 29.600 | 45 s |
+| [Claude para creadores de YouTube](https://www.instagram.com/prasadexplains/) | 439.800 | 14.400 | 64 s |
+| [Meta AI para crear contenido](https://www.instagram.com/thesocioxpert/) | 584.200 | 27.100 | 54 s |
+
+Verificar funciones y recuperación solo por canales oficiales; posible contenido promocional. TikTok: https://ignix.social/es/trends/tiktok muestra vídeos estadounidenses, no españoles. No se encontraron nuevos vídeos tecnológicos españoles verificables. Volume (27 dic.) https://tryvolume.app/working/tech-and-ai identifica mostrar resultado primero (15x rendimiento habitual, 7 cuentas) y explicar tecnología con ejemplos familiares (26x, 4 cuentas); muestra sesgada hacia éxitos.
 
 ## Tres guiones originales
-1. (30 s) ¿Te han regalado un PC? Antes de instalar programas, comprueba las actualizaciones, el espacio disponible y activa las copias de seguridad. Te enseño dónde mirar. Visual: pantalla real, sin mostrar datos personales.
-2. (25 s) ¿Te compensa cambiar a WiFi 7? Antes de pagar por un router, comprueba si tus dispositivos lo admiten y cuánto cuesta la instalación. Compara velocidad en la misma habitación y con el mismo equipo. Visual: prueba controlada y condiciones del operador.
-3. (25 s) ¿Quieres ordenar tu iPhone sin mover iconos uno a uno? Te enseño cómo agrupar aplicaciones en la pantalla de inicio, si tu versión lo permite. Visual: resultado primero y demostración real.
+1. Android lento (25 s): «¿Tu móvil va lento? Antes de comprar otro, revisa el almacenamiento, las actualizaciones y las aplicaciones que ya no usas. Te enseño dónde comprobarlo y medimos si mejora». Mostrar ajustes reales y prueba antes/después.
+2. IA y videojuegos (30 s): «Mismo juego, dos instrucciones: una genérica y otra que describe texturas, iluminación y reflejos. ¿Cuál queda mejor? Voy a probarlo sin cambiar el modelo». Mostrar resultado primero y comparar.
+3. Santos Inocentes (25 s): «Hoy puedes encontrarte anuncios tecnológicos que parecen reales y no lo son. Antes de compartirlos, busca el anuncio en la web del fabricante, comprueba la fecha y contrasta con otra fuente». Mostrar ejemplos ficticios claramente etiquetados.
 
-## Prioridad y carencias
-Prioridad: PC nuevo, WiFi 7, organización de aplicaciones. Tres publicaciones periodísticas con hora dentro de ventana (dos de seguimiento), una entrevista adicional, cinco virales secundarios, cinco pistas internacionales, cero emergentes españoles confirmados, cero métricas nativas verificadas. Faltan enlaces individuales, comentarios, compartidos, fechas y horas exactas de captura, audiencia geográfica y fuentes primarias. No se inventan métricas ni se atribuye viralidad a España sin evidencia.
+## Carencias
+Tres publicaciones periodísticas fechadas dentro de ventana; cero lanzamientos confirmados por fuente primaria. Cinco referencias virales secundarias y cinco pistas emergentes internacionales, cero emergentes españoles confirmados. Cero métricas nativas verificadas; faltan enlaces individuales, comentarios, compartidos, geografía, hora exacta de captura y visualización directa. No inventar. Prioridad editorial: Android y verificación de bulos por Santos Inocentes.
