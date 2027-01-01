@@ -1,40 +1,42 @@
-# Radar tecnológico — 31 de diciembre de 2026
+# Radar tecnológico — 1 de enero de 2027
 
-Edición parcial. Ventana objetivo: 30 dic. 07:00–31 dic. 07:00 CET.
+Edición parcial. Ventana objetivo: 31 dic. 07:00–1 ene. 07:00 CET.
 
 ## Noticias
-- AEMPS alerta sobre siete modelos de gafas Meta graduadas con software anterior a 130 por riesgo de calentamiento y lesiones. Actualizar antes de volver a usarlas; si se calientan anormalmente, quitarlas y contactar con soporte. 30 dic., 12:34 según Europa Press. [Fuente oficial](https://www.aemps.gob.es/informa/la-aemps-informa-del-riesgo-de-sobrecalentamiento-y-lesiones-cutaneas-asociado-al-uso-de-determinados-modelos-de-gafas-meta-con-lentes-graduadas/).
-- España presenta candidatura para una gigafactoría de IA en Móra la Nova, con posible ampliación a Madrid y hasta 5.000 millones de inversión prevista. No es una adjudicación. 30 dic., 23:35. [Fuente](https://www.moncloa.com/2026/12/30/gigafactoria-ia-mora-nova-3496930/).
-- RTVE informa el 30 dic. del ingreso en prisión del presunto responsable del ciberataque a la DGT que afectó a matriculaciones. No se acredita recuperación total. Hora de publicación no comprobada. [Fuente](https://www.rtve.es/play/videos/linformatiu/linformatiu-2-30-12-2026/17379204/).
-- Chollotec actualiza el 30 dic. su cesta de 1.984 productos: +2,4% en 90 días, TV y sonido -1,6%. Estudio privado, hora desconocida; no comparar directamente con cesta anterior. [Fuente](https://chollotec.com/estudios/indice-precios-tecnologia/).
+- Servimedia, 31 dic. 12:39: Movistar, Orange y Vodafone prevén subidas medias cercanas al 3% en enero; DIGI mantiene precios. Comprobar cada contrato. 11:38: Telefónica deja de ser el operador obligado del servicio universal bajo el nuevo reglamento. [Fuente](https://www.servimedia.es/node/221).
+- El País, 1 ene. 05:30: seguimiento del ciberataque a la DGT; matriculaciones retomadas progresivamente desde el 30 dic., unos 40.000 vehículos pendientes según Tráfico. No implica recuperación completa. [Fuente](https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html).
+- Europa Press, 31 dic. 13:18: Hacienda prepara un informe sobre el ciberataque a la AEAT; alcance de datos afectados no confirmado aquí. [Fuente](https://www.europapress.es/economia/fiscal-00347/noticia-hacienda-trabaja-documento-ciberataque-aeat-entregarlo-nuevo-lider-ministerio-20261231131854.html).
+- Euro digital: publicación del 1 ene. 06:10 sobre el 25 aniversario del euro en efectivo; no equivale a lanzamiento del euro digital. [Fuente](https://www.zamora24horas.com/local/euro-cumple-25-anos-encara-nueva-etapa-marcada-cambios-tecnologicos).
+- Seguimiento fuera de ventana original: MINI integrará Alexa+ desde marzo en modelos compatibles, España entre los primeros mercados; actualización prevista en julio para vehículos OS9 anteriores a marzo. [Comunicado oficial 16 dic.](https://newsroom.bmwgroup.com/emea/es/hito-digital-el-mini-asistente-personal-inteligente-funcionara-con-alexa/).
 
 ## Cinco referencias virales
-[RadarHit](https://radarhit.com/en/trends/tech), captura 31 dic. 06:24 CET, muestra internacional de siete días. Multiplicador respecto al rendimiento habitual del creador, no respecto a seguidores.
-| Perfil / tema | Plataforma | Vistas | Multiplicador | Antigüedad |
-|---|---|---:|---:|---:|
-| [selecto_media](https://www.instagram.com/selecto_media/) / puertos HDMI | Reels | 19,5 M | 952x | 5 días |
-| [liam.codez](https://www.instagram.com/liam.codez/) / comparación de IA | Reels | 9,2 M | 3500x | 5 días |
-| [absitiecfca](https://www.tiktok.com/@absitiecfca) / demostración de motores | TikTok | 5,7 M | 3331x | 5 días |
-| [insta360](https://www.instagram.com/insta360/) / demostración zoom (promocional) | Reels | 4,8 M | 71x | 4 días |
-| [marioloveasmr](https://www.youtube.com/@marioloveasmr) / unboxing Mario | Shorts | 7,3 M | 57x | 1 día |
+Última clasificación española de Shorts consultada en castellano, 31 dic.: [Veedio](https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech). Vistas globales, medias desde publicación, no incremento en 24h.
+| Creador y tema | Vistas | Likes | Duración | Media/día |
+|---|---:|---:|---:|---:|
+| Crazy bass boosted — resistencia JBL GO4 | 9 M | 38.300 | 29 s | 4,4 M |
+| Dan — precauciones telefónicas | 3,1 M | 28.800 | 43 s | 3,1 M |
+| Igor Bogdanov — problemas de carga | 5,9 M | 57.100 | 37 s | 961.000 |
+| S BENCH — iPhone frente a Samsung | 9,7 M | 160.500 | 35 s | 910.300 |
+| Chris Builds — pantalla transparente en PC | 7,6 M | 248.500 | 41 s | 890.000 |
 
-## Cinco pistas emergentes
-Misma fuente, selección editorial de referencias con rendimiento atípico; no se acredita aceleración ni audiencia española.
-| Perfil / tema | Plataforma | Vistas | Multiplicador | Antigüedad |
-|---|---|---:|---:|---:|
-| [dimitrii_swan](https://www.tiktok.com/@dimitrii_swan) / prevención robo iPhone | TikTok | 1,7 M | 524x | 5 días |
-| [machine.obsessed](https://www.tiktok.com/@machine.obsessed) / funcionamiento cafetera | TikTok | 1,7 M | 2230x | 1 día |
-| [mhafu_official](https://www.instagram.com/mhafu_official/) / diferencias HDMI | Reels | 1,9 M | 445x | 4 días |
-| [techuniverz](https://www.tiktok.com/@techuniverz) / ajustes cámara iPhone | TikTok | 888.000 | 448x | 4 días |
-| [tech_faraz](https://www.instagram.com/tech_faraz/) / borrado mensajes Instagram | Reels | 2,7 M | 99x | 6 días |
+Se excluyen supuestas demostraciones del Galaxy S27 sin autenticidad comprobada. No reproducir pruebas destructivas. Una respuesta afirmativa por teléfono no demuestra por sí sola fraude.
 
-## Shorts España
-[Veedio](https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech): última captura disponible fechada 30 dic., 24 vídeos, mediana 1,4 M vistas/día desde publicación. JBL Wave 23,5 M frente a 23,1 M del informe anterior (+1,7% aproximado, intervalo desconocido). No se presenta como clasificación del 31. Excluir supuestas cámaras de dispositivos futuros sin verificar. No reproducir pruebas destructivas.
+## Cinco pistas emergentes internacionales (no confirmadas como emergentes españolas)
+[RadarHit global](https://radarhit.com/en/trends/tech) y [muestra estadounidense](https://radarhit.com/en/trends/tech/usa). Multiplicador frente al rendimiento habitual, no vistas/seguidores.
+| Plataforma / creador | Tema | Vistas | Multiplicador |
+|---|---|---:|---:|
+| TikTok / machine.obsessed | funcionamiento cafetera | 2 M | 1317× |
+| TikTok / cienciaenunpardeminutos | acústica de subwoofer | 620.000 | 42× |
+| TikTok / cienciaenunpardeminutos | diseño acústico Xiaomi | 292.000 | 20× |
+| Reels / rayosoress | perfiles separados Android | 1,2 M | 2,1× |
+| Shorts / marioloveasmr | unboxing ASMR Mario | 7,5 M | 57× |
+
+Las dos referencias de acústica y Android proceden de la muestra estadounidense. Cafetera y unboxing ya aparecieron ayer: seguimiento, no nuevas entradas. Cafetera 1,7→2 M (+17,6%); unboxing 7,3→7,5 M (+2,7%), comparaciones aproximadas entre capturas, no intervalos exactos.
 
 ## Tres guiones
-**1. Alerta gafas Meta (30 s).** «Si tienes gafas inteligentes Meta graduadas, revisa el modelo y la versión de software. Sanidad ha alertado sobre siete modelos. Si el tuyo está afectado, actualízalo a la versión 130 o superior antes de volver a usarlo». Visual: aviso oficial y app.
-**2. No todos los HDMI son iguales (25 s).** «¿Has conectado tu consola al puerto correcto? Busca las etiquetas de tu televisor: eARC para audio compatible y el puerto que admita las prestaciones de tu consola. Comprueba el manual y compara». Visual: puertos reales.
-**3. Graba las luces de Nochevieja (25 s).** «Voy a grabar las mismas luces con dos ajustes de cámara. Bloqueo exposición si mi móvil lo permite y comparo con el modo automático. ¿Cuál queda mejor?». Visual: dos tomas reales.
+1. 25 s: «¿Tu tarifa de móvil sube en enero? Revisa el aviso de tu operador, compara el precio final con el anterior y comprueba qué servicios necesitas realmente». Visual: facturas anonimizadas y tarifas oficiales.
+2. 30 s: «¿Tu móvil solo carga cuando mueves el cable? Prueba otro cable y cargador compatibles. Si sigue fallando, no fuerces el conector y consulta al fabricante». Visual: prueba segura con accesorios compatibles.
+3. 25 s: «¿Por qué un altavoz pequeño puede sonar tan diferente a otro? Vamos a comparar dos modelos con la misma canción, distancia y volumen equivalente». Visual: prueba real sin manipular el audio.
 
 ## Carencias
-Dos noticias con hora comprobada dentro de ventana, dos adicionales fechadas, una fuente primaria oficial. Cinco referencias virales y cinco pistas emergentes internacionales secundarias; cero emergentes españoles confirmados y cero métricas nativas verificadas. Enlaces de perfiles y recopilaciones, no enlaces individuales comprobados; faltan seguidores, likes, comentarios, compartidos, duración, audiencia y visionado directo. No se acredita crecimiento en 24 horas. Prioridad editorial: alerta Meta, HDMI, cámara móvil. No se inventan datos.
+Cinco referencias virales secundarias, cinco pistas internacionales (tres nuevas respecto al informe anterior), cero emergentes españolas confirmadas, cero métricas nativas verificadas. No se han recuperado enlaces individuales comprobados, seguidores, comentarios, compartidos, audiencia ni visionado directo. La clasificación española en castellano sigue fechada el 31 dic.; no se presenta como nueva del 1 ene. Prioridad editorial: tarifas, problemas de carga y acústica. No se inventan datos.
