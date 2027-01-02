@@ -1,42 +1,89 @@
-# Radar tecnológico — 1 de enero de 2027
+# Radar tecnológico — 2 de enero de 2027
 
-Edición parcial. Ventana objetivo: 31 dic. 07:00–1 ene. 07:00 CET.
+Edición parcial. Ventana objetivo: 1 ene. 07:00–2 ene. 07:00 CET. Recuperación del informe de la mañana; se distingue la comprobación posterior de las fuentes dinámicas.
 
-## Noticias
-- Servimedia, 31 dic. 12:39: Movistar, Orange y Vodafone prevén subidas medias cercanas al 3% en enero; DIGI mantiene precios. Comprobar cada contrato. [Fuente: tarifas](https://www.servimedia.es/noticias/telefonica-orange-vodafone-suben-3-media-tarifas-2027-digi-mantiene-congeladas/1413764170). 11:38: Telefónica deja de ser el operador obligado del servicio universal bajo el nuevo reglamento. [Fuente: servicio universal](https://www.servimedia.es/index.php/noticias/telefonica-dejara-manana-ser-prestador-servicio-universal-telecomunicaciones/1413764508).
-- El País, 1 ene. 05:30: seguimiento del ciberataque a la DGT; matriculaciones retomadas progresivamente desde el 30 dic., unos 40.000 vehículos pendientes según Tráfico. No implica recuperación completa. [Fuente](https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html).
-- Europa Press, 31 dic. 13:18: Hacienda prepara un informe sobre el ciberataque a la AEAT; alcance de datos afectados no confirmado aquí. [Fuente](https://www.europapress.es/economia/fiscal-00347/noticia-hacienda-trabaja-documento-ciberataque-aeat-entregarlo-nuevo-lider-ministerio-20261231131854.html).
-- Euro digital: publicación del 1 ene. 06:10 sobre el 25 aniversario del euro en efectivo; no equivale a lanzamiento del euro digital. [Fuente](https://www.zamora24horas.com/local/euro-cumple-25-anos-encara-nueva-etapa-marcada-cambios-tecnologicos).
-- Seguimiento fuera de ventana original: MINI integrará Alexa+ desde marzo en modelos compatibles, España entre los primeros mercados; actualización prevista en julio para vehículos OS9 anteriores a marzo. [Comunicado oficial 16 dic.](https://newsroom.bmwgroup.com/emea/es/hito-digital-el-mini-asistente-personal-inteligente-funcionara-con-alexa/).
+## Noticias de las últimas 24 horas
+- **Centro Dramático Nacional**: el incidente de seguridad en su proveedor de entradas llevó a suspender temporalmente la venta por todos los canales. No se ha confirmado aquí una filtración de datos personales. 1 ene., 20:59 CET; [elDiario.es](https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html).
+- **Michelin**: la empresa aisló sistemas afectados por un incidente de ciberseguridad; alcance definitivo y consecuencias para clientes pendientes de confirmar. 1 ene., 22:03 CET; [Omicrono](https://www.elespanol.com/omicrono/20270101/centro-dramatico-nacional-michelin-primeras-victimas-oleada-ciberataques/1003744513703_0.html).
 
-## Cinco referencias virales
-Última clasificación española de Shorts consultada en castellano, 31 dic.: [Veedio](https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech). Vistas globales, medias desde publicación, no incremento en 24h.
-| Creador y tema | Vistas | Likes | Duración | Media/día |
-|---|---:|---:|---:|---:|
-| Crazy bass boosted — resistencia JBL GO4 | 9 M | 38.300 | 29 s | 4,4 M |
-| Dan — precauciones telefónicas | 3,1 M | 28.800 | 43 s | 3,1 M |
-| Igor Bogdanov — problemas de carga | 5,9 M | 57.100 | 37 s | 961.000 |
-| S BENCH — iPhone frente a Samsung | 9,7 M | 160.500 | 35 s | 910.300 |
-| Chris Builds — pantalla transparente en PC | 7,6 M | 248.500 | 41 s | 890.000 |
+### Entrevistas y seguimiento (no nuevos incidentes)
+- Alberto García Arrieta, responsable de Digital Core de Accenture, prevé mayor sofisticación de los ciberataques con la automatización y apunta a una mayor rentabilidad empresarial de la IA. 1 ene., 08:27 CET; [Cadena SER](https://cadenaser.com/nacional/2027/01/01/los-ciberataques-van-a-seguir-aumentando-en-numero-y-en-sofisticacion-cadena-ser/).
+- Rosalía Machín citó el 31,8 % de ataques dirigidos a administraciones públicas según datos de ENISA; ámbito y periodo de esa cifra no comprobados independientemente aquí. La entrevista original es del 20 de diciembre; el artículo del 2 ene., 05:30 CET reutiliza el identificador de una edición del 31 dic. [Heraldo](https://www.heraldo.es/noticias/nacional/2027/01/02/rosalia-machin-mando-ciberseguridad-guardia-civil-ciberataques-iban-dirigidos-empresas-privadas-pero-hablamos-administraciones-publicas-2078926.amp.html).
 
-Se excluyen supuestas demostraciones del Galaxy S27 sin autenticidad comprobada. No reproducir pruebas destructivas. Una respuesta afirmativa por teléfono no demuestra por sí sola fraude.
+## Oportunidades virales y emergentes
+El informe de la mañana registró cinco referencias virales secundarias y cinco pistas emergentes internacionales de RadarHit (captura anterior del 1 ene., 12:59 CET), incluidas comparativas de IA, conexiones HDMI, dispositivos cotidianos y una promoción de Insta360. No se conserva el desglose individual completo de esa captura. Las capacidades de IA anunciadas requieren comprobación independiente.
+Fuentes: [RadarHit global](https://radarhit.com/en/trends/tech), [muestra estadounidense](https://radarhit.com/en/trends/tech/usa).
 
-## Cinco pistas emergentes internacionales (no confirmadas como emergentes españolas)
-[RadarHit global](https://radarhit.com/en/trends/tech) y [muestra estadounidense](https://radarhit.com/en/trends/tech/usa). Multiplicador frente al rendimiento habitual, no vistas/seguidores.
-| Plataforma / creador | Tema | Vistas | Multiplicador |
+Comprobación posterior del 2 ene., 14:23 CET (fuera de la ventana original; **no** son cifras del radar de la mañana):
+| Plataforma / creador | Tema | Vistas acumuladas | Multiplicador |
 |---|---|---:|---:|
-| TikTok / machine.obsessed | funcionamiento cafetera | 2 M | 1317× |
-| TikTok / cienciaenunpardeminutos | acústica de subwoofer | 620.000 | 42× |
-| TikTok / cienciaenunpardeminutos | diseño acústico Xiaomi | 292.000 | 20× |
-| Reels / rayosoress | perfiles separados Android | 1,2 M | 2,1× |
-| Shorts / marioloveasmr | unboxing ASMR Mario | 7,5 M | 57× |
+| TikTok / machine.obsessed | Explicación de una cafetera | 2,3 M | 1227× |
+| Reels / rogich_ | Precinto y autenticidad de iPhone | 4 M | 69× |
+| Shorts / marioloveasmr | Unboxing ASMR Mario | 8,6 M | 33× |
+| Reels / mhafu_official | Por qué los puertos HDMI difieren | 1,9 M | 445× |
+| TikTok / itsandrewbond | Funciones del iPhone | 4,4 M | 89× |
 
-Las dos referencias de acústica y Android proceden de la muestra estadounidense. Cafetera y unboxing ya aparecieron ayer: seguimiento, no nuevas entradas. Cafetera 1,7→2 M (+17,6%); unboxing 7,3→7,5 M (+2,7%), comparaciones aproximadas entre capturas, no intervalos exactos.
+Muestra internacional secundaria de siete días; multiplicador respecto al rendimiento habitual del creador, no frente a seguidores. No son cinco tendencias españolas confirmadas. La autenticidad de lo mostrado no se ha comprobado; no utilizar los contenidos originales sin autorización.
 
-## Tres guiones
-1. 25 s: «¿Tu tarifa de móvil sube en enero? Revisa el aviso de tu operador, compara el precio final con el anterior y comprueba qué servicios necesitas realmente». Visual: facturas anonimizadas y tarifas oficiales.
-2. 30 s: «¿Tu móvil solo carga cuando mueves el cable? Prueba otro cable y cargador compatibles. Si sigue fallando, no fuerces el conector y consulta al fabricante». Visual: prueba segura con accesorios compatibles.
-3. 25 s: «¿Por qué un altavoz pequeño puede sonar tan diferente a otro? Vamos a comparar dos modelos con la misma canción, distancia y volumen equivalente». Visual: prueba real sin manipular el audio.
+## YouTube Shorts España
+Fuente: [Veedio](https://www.veedio.co/es/trending/youtube-shorts/country/spain/science-and-tech). Captura de la mañana registrada en el informe: 24 Shorts, 1 nueva entrada, mediana 1,3 M vistas/día, coincidencia con EE. UU. 58,3 %. No se ha podido reproducir esa captura exacta.
 
-## Carencias
-Cinco referencias virales secundarias, cinco pistas internacionales (tres nuevas respecto al informe anterior), cero emergentes españolas confirmadas, cero métricas nativas verificadas. No se han recuperado enlaces individuales comprobados, seguidores, comentarios, compartidos, audiencia ni visionado directo. La clasificación española en castellano sigue fechada el 31 dic.; no se presenta como nueva del 1 ene. Prioridad editorial: tarifas, problemas de carga y acústica. No se inventan datos.
+| Vídeo | Vistas totales (mañana) | Likes (mañana) |
+|---|---:|---:|
+| Los ordenadores de Linus Tech Tips | 2,6 M | 95.600 |
+| Apagar la PlayStation | 14 M | 110.300 |
+
+También aparecía un vídeo en castellano sobre precauciones ante llamadas, con 1,5 M vistas/día. Una respuesta afirmativa durante una llamada no prueba por sí sola fraude. Se excluyen vídeos sobre supuestas demostraciones del Galaxy S27 Ultra sin autenticidad comprobada.
+
+En el control posterior del 2 de enero, Veedio mostraba 24 Shorts, mediana 1,2 M/día; Linus Tech Tips 2,9 M y 101.700 likes, Speed McQueen (PlayStation) 14,1 M y 111.300 likes, Dan (llamadas) 3,8 M y 32.500 likes. Datos secundarios globales de vídeos clasificados para España, no métricas nativas ni crecimiento diario exacto.
+
+## Evolución de tendencias (cifras redondeadas de los informes)
+| Tema | 31 dic. | 1 ene. | 2 ene. (mañana) | Variación aparente desde el 1 ene. |
+|---|---:|---:|---:|---:|
+| Cafetera | 1,7 M | 2 M | 2,2 M | +10 % |
+| Unboxing ASMR Mario | 7,3 M | 7,5 M | 8,5 M | +13,3 % |
+
+Capturas no necesariamente separadas por 24 horas; no se ha confirmado la identidad individual de los vídeos mediante sus enlaces originales. Los datos de la comprobación posterior no sustituyen los de la mañana.
+
+## Prioridades editoriales
+| Tema | Formato | Prioridad |
+|---|---|---|
+| Detectar un móvil falsificado antes de Reyes | Tutorial | Muy alta |
+| Qué puerto HDMI utilizar | Demostración | Muy alta |
+| Proteger el móvil frente a robos | Tutorial | Muy alta |
+| Cómo funcionan los altavoces | Divulgación | Alta |
+| Comparar dos modelos de IA | Experimento | Alta |
+
+## Tres guiones listos para grabar
+**Guion 1 — ¿Te van a regalar un iPhone por Reyes?**
+
+30 segundos · Prioridad de hoy
+
+«Si vas a comprar un iPhone antes de Reyes, no te fíes únicamente de que la caja esté precintada. Comprueba el vendedor, la factura, el número de serie y que el dispositivo funcione correctamente. Un precinto no garantiza que sea original».
+
+Visuales: embalaje, ajustes del dispositivo y comprobaciones oficiales.
+
+---
+
+**Guion 2 — Activa esto antes de que te roben el móvil**
+
+25 segundos · Seguridad tecnológica
+
+«Antes de salir de casa, comprueba que tienes activada la localización de tu móvil y las funciones de protección antirrobo compatibles. Te enseño dónde encontrarlas y qué puedes hacer si pierdes el teléfono».
+
+Visuales: grabación de pantalla con los ajustes reales.
+
+---
+
+**Guion 3 — ¿Por qué un altavoz pequeño puede tener tantos graves?**
+
+30 segundos · Divulgación tecnológica
+
+«Este altavoz parece demasiado pequeño para tener tantos graves. Pero su diseño interior también influye en el sonido. Vamos a comparar dos altavoces con la misma canción, a la misma distancia y sin modificar el audio».
+
+Visuales: primeros planos y comparación sonora real.
+
+## Estado de la investigación
+Dos noticias de nuevos incidentes, una entrevista publicada durante la ventana y un seguimiento de una entrevista anterior. Cinco referencias virales y cinco pistas internacionales señaladas en el radar original, sin desglose completo de esa captura. Cinco referencias secundarias concretas identificadas en el control posterior; cero tendencias emergentes españolas confirmadas, cero métricas nativas verificadas. Tres guiones originales conservados.
+
+Pendientes: enlaces individuales comprobados, seguidores, comentarios, compartidos, crecimiento exacto en 24 horas, procedencia de las audiencias y visionado directo. No se han inventado métricas. La programación diaria permanece sin modificaciones.
